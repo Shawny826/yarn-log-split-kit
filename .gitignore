@@ -1,0 +1,16 @@
+# 只读参考脚本（含内网地址、主机名和路径），只留在本地，不提交
+ref/
+
+# 拆分产物与本地运行输出
+out/
+**/split/
+TestResults*.xml
+
+# Python 原型 / 工具环境
+.venv/
+venv*/
+__pycache__/
+*.pyc
+
+# 跨机器传输用的 git bundle
+*.bundle

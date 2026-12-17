@@ -1,0 +1,766 @@
+Container: container_1777344560371_0024_01_000001 on node-2_8041
+LogAggregationType: AGGREGATED
+================================================================
+LogType:directory.info
+LogLastModifiedTime:Wed Dec 16 14:54:56 +0800 2026
+LogLength:7846
+LogContents:
+ls -l:
+total 148
+lrwxrwxrwx 1 hadoop hadoop    104 Dec 16 14:54 __app__.jar -> /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3781/app-yarn-test-runner.jar
+lrwxrwxrwx 1 hadoop hadoop     99 Dec 16 14:54 app-gis-toolkit.xml -> /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/4054/app-gis-toolkit.xml
+-rw-r--r-- 1 hadoop hadoop     69 Dec 16 14:54 container_tokens
+-rwx------ 1 hadoop hadoop    734 Dec 16 14:54 default_container_executor_session.sh
+-rwx------ 1 hadoop hadoop    789 Dec 16 14:54 default_container_executor.sh
+-rwx------ 1 hadoop hadoop 120968 Dec 16 14:54 launch_container.sh
+lrwxrwxrwx 1 hadoop hadoop     93 Dec 16 14:54 log4j2-test.xml -> /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/4141/log4j2-test.xml
+lrwxrwxrwx 1 hadoop hadoop     96 Dec 16 14:54 logging.properties -> /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3983/logging.properties
+lrwxrwxrwx 1 hadoop hadoop    103 Dec 16 14:54 scala-library-2.12.15.jar -> /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/4156/scala-library-2.12.15.jar
+lrwxrwxrwx 1 hadoop hadoop     96 Dec 16 14:54 __spark_conf__ -> /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/4149/__spark_conf__.zip
+drwxrwxr-x 2 hadoop hadoop  12288 Dec 16 14:54 __spark_libs__
+drwx--x--- 2 hadoop hadoop     10 Dec 16 14:54 tmp
+find -L . -maxdepth 5 -ls:
+6444192943   28 drwx--x---   4 hadoop   hadoop      24576 Dec 16 14:54 .
+10761280659    0 drwx--x---   2 hadoop   hadoop         10 Dec 16 14:54 ./tmp
+6444192944    4 -rw-r--r--   1 hadoop   hadoop         69 Dec 16 14:54 ./container_tokens
+6444192945    4 -rw-r--r--   1 hadoop   hadoop         12 Dec 16 14:54 ./.container_tokens.crc
+6444192946  120 -rwx------   1 hadoop   hadoop     120968 Dec 16 14:54 ./launch_container.sh
+6444192947    4 -rw-r--r--   1 hadoop   hadoop        956 Dec 16 14:54 ./.launch_container.sh.crc
+6444192948    4 -rwx------   1 hadoop   hadoop        734 Dec 16 14:54 ./default_container_executor_session.sh
+6444192949    4 -rw-r--r--   1 hadoop   hadoop         16 Dec 16 14:54 ./.default_container_executor_session.sh.crc
+6444192950    4 -rwx------   1 hadoop   hadoop        789 Dec 16 14:54 ./default_container_executor.sh
+6444192951    4 -rw-r--r--   1 hadoop   hadoop         16 Dec 16 14:54 ./.default_container_executor.sh.crc
+12892153085   16 drwxrwxr-x   2 hadoop   hadoop      12288 Dec 16 14:54 ./__spark_libs__
+6442645155 14348 -r-xr-xr-x   1 hadoop   hadoop   14689744 May 15  2026 ./__spark_libs__/spark-core_2.12-3.5.2.jar
+6442543407 2380 -r-xr-xr-x   1 hadoop   hadoop    2434033 May 15  2026 ./__spark_libs__/spark-network-common_2.12-3.5.2.jar
+4300593098 5308 -r-xr-xr-x   1 hadoop   hadoop    5433857 May 15  2026 ./__spark_libs__/scala-library-2.12.18.jar
+4300064060    4 -r-x------   1 hadoop   hadoop       1201 Dec 16 14:54 ./log4j2-test.xml
+19331942298    4 -r-x------   1 hadoop   hadoop       1947 Dec 16 14:53 ./logging.properties
+10760996256   28 -r-x------   1 hadoop   hadoop      26141 Dec 16 14:53 ./__app__.jar
+6444192896   12 -r-x------   1 hadoop   hadoop       9816 Dec 16 14:54 ./app-gis-toolkit.xml
+14864493    0 drwx------   3 hadoop   hadoop        154 Dec 16 14:54 ./__spark_conf__
+2152144707    4 drwx------   2 hadoop   hadoop       4096 Dec 16 14:54 ./__spark_conf__/__hadoop_conf__
+2152144708    4 -r-x------   1 hadoop   hadoop       2600 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/mapred-site.xml
+2152144709   16 -r-x------   1 hadoop   hadoop      13700 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/log4j.properties
+2152144710    4 -r-x------   1 hadoop   hadoop       2591 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/yarnservice-log4j.properties
+2152144711   20 -r-x------   1 hadoop   hadoop      16738 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/hadoop-env.sh
+2152144712    4 -r-x------   1 hadoop   hadoop       1657 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/httpfs-log4j.properties
+2152144713    4 -r-x------   1 hadoop   hadoop       3321 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/hadoop-metrics2.properties
+2152144714    4 -r-x------   1 hadoop   hadoop       2902 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/yarn-site.xml
+2152144715    4 -r-x------   1 hadoop   hadoop       3999 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/hadoop-env.cmd
+2152144716    4 -r-x------   1 hadoop   hadoop         35 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/workers
+2152144717    4 -r-x------   1 hadoop   hadoop       1201 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/core-site.xml
+2152144718    4 -r-x------   1 hadoop   hadoop       1860 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/kms-log4j.properties
+2152144719    4 -r-x------   1 hadoop   hadoop       2250 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/yarn-env.cmd
+2152144720    0 -r-x------   1 hadoop   hadoop          0 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/excludes
+2152144721   12 -r-x------   1 hadoop   hadoop       9213 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/capacity-scheduler.xml
+2152144722    4 -r-x------   1 hadoop   hadoop       3518 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/kms-acls.xml
+2152144723    4 -r-x------   1 hadoop   hadoop       1335 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/configuration.xsl
+2152144724    8 -r-x------   1 hadoop   hadoop       6383 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/yarn-env.sh
+2152144725    4 -r-x------   1 hadoop   hadoop       1688 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/hdfs-site.xml
+2152144726    4 -r-x------   1 hadoop   hadoop       2567 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/container-executor.cfg
+2152144727    4 -r-x------   1 hadoop   hadoop       1764 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/mapred-env.sh
+2152144728    4 -r-x------   1 hadoop   hadoop        683 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/hdfs-rbf-site.xml
+2152144729    4 -r-x------   1 hadoop   hadoop       2681 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/user_ec_policies.xml.template
+2152144730    4 -r-x------   1 hadoop   hadoop       3414 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/hadoop-user-functions.sh.example
+2152144731    4 -r-x------   1 hadoop   hadoop       2316 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/ssl-client.xml.example
+2152144732    4 -r-x------   1 hadoop   hadoop       1351 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/kms-env.sh
+2152144733    4 -r-x------   1 hadoop   hadoop         21 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/datas
+2152144734   12 -r-x------   1 hadoop   hadoop      11765 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/hadoop-policy.xml
+2152144735    4 -r-x------   1 hadoop   hadoop       1484 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/httpfs-env.sh
+2152144736    4 -r-x------   1 hadoop   hadoop        620 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/httpfs-site.xml
+2152144737    4 -r-x------   1 hadoop   hadoop        951 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/mapred-env.cmd
+2152144738    4 -r-x------   1 hadoop   hadoop        105 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/hdfs-env.sh
+2152144739    4 -r-x------   1 hadoop   hadoop       2697 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/ssl-server.xml.example
+2152144740    4 -r-x------   1 hadoop   hadoop        682 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/kms-site.xml
+2152144741    8 -r-x------   1 hadoop   hadoop       4113 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/mapred-queues.xml.template
+14864494  152 -r-x------   1 hadoop   hadoop     155503 Dec 16 14:53 ./__spark_conf__/__spark_hadoop_conf__.xml
+14864495   72 -r-x------   1 hadoop   hadoop      71853 Dec 16 14:53 ./__spark_conf__/__spark_conf__.properties
+14864496  116 -r-x------   1 hadoop   hadoop     116388 Dec 16 14:53 ./__spark_conf__/__spark_dist_cache__.properties
+broken symlinks(find -L . -maxdepth 5 -type l -ls):
+
+End of LogType:directory.info
+*******************************************************************************
+
+Container: container_1777344560371_0024_01_000001 on node-2_8041
+LogAggregationType: AGGREGATED
+================================================================
+LogType:launch_container.sh
+LogLastModifiedTime:Wed Dec 16 14:54:56 +0800 2026
+LogLength:6393
+LogContents:
+#!/bin/bash
+
+set -o pipefail -e
+export PRELAUNCH_OUT="/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000001/prelaunch.out"
+exec >"${PRELAUNCH_OUT}"
+export PRELAUNCH_ERR="/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000001/prelaunch.err"
+exec 2>"${PRELAUNCH_ERR}"
+echo "Setting up env variables"
+export JAVA_HOME=${JAVA_HOME:-"/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.272.b10-1.el7_9.x86_64"}
+export HADOOP_COMMON_HOME=${HADOOP_COMMON_HOME:-"/opt/hadoop3"}
+export HADOOP_HDFS_HOME=${HADOOP_HDFS_HOME:-"/opt/hadoop3"}
+export HADOOP_CONF_DIR=${HADOOP_CONF_DIR:-"/opt/hadoop3/etc/hadoop"}
+export HADOOP_YARN_HOME=${HADOOP_YARN_HOME:-"/opt/hadoop3"}
+export HADOOP_HOME=${HADOOP_HOME:-"/opt/hadoop3"}
+export PATH=${PATH:-"/opt/hadoop3/bin:/opt/spark3/bin:/opt/scala-2.12/bin:/opt/hbase2/bin:/usr/local/bin:/usr/bin"}
+export LANG=${LANG:-"en_US.UTF-8"}
+export HADOOP_TOKEN_FILE_LOCATION="/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024/container_1777344560371_0024_01_000001/container_tokens"
+export CONTAINER_ID="container_1777344560371_0024_01_000001"
+export NM_PORT="8041"
+export NM_HOST="node-2"
+export NM_HTTP_PORT="8042"
+export LOCAL_DIRS="/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024"
+export LOCAL_USER_DIRS="/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/"
+export LOG_DIRS="/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000001"
+export USER="hadoop"
+export LOGNAME="hadoop"
+export HOME="/home/"
+export PWD="/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024/container_1777344560371_0024_01_000001"
+export LOCALIZATION_COUNTERS="331989758,337433503,464,251,11333"
+export JVM_PID="$$"
+export NM_AUX_SERVICE_mapreduce_shuffle="AAA0+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+export SPARK_YARN_STAGING_DIR="hdfs://node-1:9000/user/hadoop/.sparkStaging/application_1777344560371_0024"
+export APPLICATION_WEB_PROXY_BASE="/proxy/application_1777344560371_0024"
+export GDAL_CACHEMAX="256"
+export SPARK_PREFER_IPV6="false"
+export CLASSPATH="$PWD/*:$PWD:$PWD/__spark_conf__:$PWD/__spark_libs__/*:$PWD/__spark_conf__/__hadoop_conf__"
+export APP_SUBMIT_TIME_ENV="1797404033521"
+export SPARK_USER="hadoop"
+export PYTHONHASHSEED="0"
+export MALLOC_ARENA_MAX="4"
+echo "Setting up job resources"
+mkdir -p __spark_libs__
+ln -sf -- "/data/hadoop3/tmp/nm-local-dir/filecache/231/spark-core_2.12-3.5.2.jar" "__spark_libs__/spark-core_2.12-3.5.2.jar"
+ln -sf -- "/data/hadoop3/tmp/nm-local-dir/filecache/162/spark-network-common_2.12-3.5.2.jar" "__spark_libs__/spark-network-common_2.12-3.5.2.jar"
+ln -sf -- "/data/hadoop3/tmp/nm-local-dir/filecache/36/scala-library-2.12.18.jar" "__spark_libs__/scala-library-2.12.18.jar"
+ln -sf -- "/data/hadoop3/tmp/nm-local-dir/filecache/146/hadoop-client-api-3.3.4.jar" "__spark_libs__/hadoop-client-api-3.3.4.jar"
+echo "Copying debugging information"
+# Creating copy of launch script
+cp "launch_container.sh" "/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000001/launch_container.sh"
+chmod 640 "/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000001/launch_container.sh"
+# Determining directory contents
+echo "ls -l:" 1>"/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000001/directory.info"
+ls -l 1>>"/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000001/directory.info"
+echo "find -L . -maxdepth 5 -ls:" 1>>"/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000001/directory.info"
+find -L . -maxdepth 5 -ls 1>>"/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000001/directory.info"
+echo "broken symlinks(find -L . -maxdepth 5 -type l -ls):" 1>>"/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000001/directory.info"
+find -L . -maxdepth 5 -type l -ls 1>>"/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000001/directory.info"
+echo "Launching container"
+exec /bin/bash -c "$JAVA_HOME/bin/java -server -Djava.net.preferIPv6Addresses=false -XX:+IgnoreUnrecognizedVMOptions --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.base/jdk.internal.ref=ALL-UNNAMED --add-opens=java.base/sun.nio.ch=ALL-UNNAMED --add-opens=java.base/sun.nio.cs=ALL-UNNAMED --add-opens=java.base/sun.security.action=ALL-UNNAMED --add-opens=java.base/sun.util.calendar=ALL-UNNAMED --add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED -Djdk.reflect.useDirectMethodHandle=false -Xmx1024m -Djava.io.tmpdir=$PWD/tmp '-Djava.util.logging.config.file=./logging.properties' '-Dlog4j2.configurationFile=./log4j2-test.xml' '-Dlog4j.configurationFile=./log4j2-test.xml' '-Dapp.config.file=./app-gis-toolkit.xml' '-Dapp.debug.driver.dump.enable=false' -Dspark.yarn.app.container.log.dir=/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000001 org.apache.spark.deploy.yarn.ApplicationMaster --class 'com.example.app.test.yarn.IsolatedYarnTestMain' --jar file:/data/yarn-test/runs/run-20261216-145322-6345c0/runner/app-yarn-test-runner.jar --arg '--app-name' --arg 'yarn-test-gdal-smoke-run-20261216-145322-6345c0' --arg '--num-executors' --arg '2' --arg '--executor-cores' --arg '2' --arg '--memory-fraction' --arg '-1' --arg '--expected-gdal-cachemax' --arg '256' --arg '--case' --arg 'gdal-smoke' --arg '--timeout-sec' --arg '600' --properties-file $PWD/__spark_conf__/__spark_conf__.properties --dist-cache-conf $PWD/__spark_conf__/__spark_dist_cache__.properties 1> /opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000001/stdout 2> /opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000001/stderr"
+
+End of LogType:launch_container.sh
+************************************************************************************
+
+Container: container_1777344560371_0024_01_000001 on node-2_8041
+LogAggregationType: AGGREGATED
+================================================================
+LogType:prelaunch.err
+LogLastModifiedTime:Wed Dec 16 14:54:56 +0800 2026
+LogLength:0
+LogContents:
+
+End of LogType:prelaunch.err
+******************************************************************************
+
+Container: container_1777344560371_0024_01_000001 on node-2_8041
+LogAggregationType: AGGREGATED
+================================================================
+LogType:prelaunch.out
+LogLastModifiedTime:Wed Dec 16 14:54:56 +0800 2026
+LogLength:100
+LogContents:
+Setting up env variables
+Setting up job resources
+Copying debugging information
+Launching container
+
+End of LogType:prelaunch.out
+******************************************************************************
+
+Container: container_1777344560371_0024_01_000001 on node-2_8041
+LogAggregationType: AGGREGATED
+================================================================
+LogType:stderr
+LogLastModifiedTime:Wed Dec 16 14:54:56 +0800 2026
+LogLength:95
+LogContents:
+Native library load failed.
+java.lang.UnsatisfiedLinkError: no gdalalljni in java.library.path
+
+End of LogType:stderr
+***********************************************************************
+
+Container: container_1777344560371_0024_01_000001 on node-2_8041
+LogAggregationType: AGGREGATED
+================================================================
+LogType:stdout
+LogLastModifiedTime:Wed Dec 16 14:54:56 +0800 2026
+LogLength:14228
+LogContents:
+2026-12-16 14:54:10,001 [main] [org.apache.hadoop.util.NativeCodeLoader] [WARN] - Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[IsolatedYarnTestMain] Starting IsolatedYarnTestMain: appName=yarn-test-gdal-smoke-run-20261216-145322-6345c0, case=gdal-smoke, numExecutors=2, executorCores=2, memoryFraction=-1.0, expectedGdalCacheMaxMB=256, skipGdalInit=false, timeoutSec=600
+2026-12-16 14:54:42,502 [Driver] [com.example.app.framework.spark.common.SparkRuntime] [INFO] - 当前运行中的容器数量为：2, 期望的容器数量为：3
+2026-12-16 14:54:45,503 [Driver] [com.example.app.framework.spark.common.SparkRuntime] [INFO] - 当前运行中的容器数量为：3, 期望的容器数量为：3
+[IsolatedYarnTestMain] SparkRuntime.startCluster completed. appId=application_1777344560371_0024
+2026-12-16 14:54:46,974 [Driver] [com.azavea.gdal.GDALWarp] [INFO] - OS: linux, ARCH: amd64
+2026-12-16 14:54:46,978 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - GDAL Version:v3.6.4
+2026-12-16 14:54:46,980 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libcom_err.so.2
+2026-12-16 14:54:46,982 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libgeos.so.3.10.2
+2026-12-16 14:54:47,016 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libgeos_c.so.1
+2026-12-16 14:54:47,021 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libidn.so.11
+2026-12-16 14:54:47,024 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libjbig.so.2.0
+2026-12-16 14:54:47,025 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libjpeg.so.62
+2026-12-16 14:54:47,029 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libkeyutils.so.1
+2026-12-16 14:54:47,031 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/liblber-2.4.so.2
+2026-12-16 14:54:47,033 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libnspr4.so
+2026-12-16 14:54:47,036 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libpcre.so.1
+2026-12-16 14:54:47,041 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libplc4.so
+2026-12-16 14:54:47,042 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libplds4.so
+2026-12-16 14:54:47,043 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libnssutil3.so
+2026-12-16 14:54:47,046 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libnss3.so
+2026-12-16 14:54:47,060 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libselinux.so.1
+2026-12-16 14:54:47,062 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libkrb5support.so.0
+2026-12-16 14:54:47,064 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libk5crypto.so.3
+2026-12-16 14:54:47,067 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libkrb5.so.3
+2026-12-16 14:54:47,076 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libgssapi_krb5.so.2
+2026-12-16 14:54:47,080 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libsasl2.so.3
+2026-12-16 14:54:47,082 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libsmime3.so
+2026-12-16 14:54:47,084 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libssl3.so
+2026-12-16 14:54:47,088 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libz.so.1
+2026-12-16 14:54:47,089 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libcrypto.so.10
+2026-12-16 14:54:47,104 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libsqlite3.so.0
+2026-12-16 14:54:47,136 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libssl.so.10
+2026-12-16 14:54:47,140 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libldap-2.4.so.2
+2026-12-16 14:54:47,143 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libssh2.so.1
+2026-12-16 14:54:47,144 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libcurl.so.4
+2026-12-16 14:54:47,148 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libtiff.so.5
+2026-12-16 14:54:47,151 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libproj.so.25
+2026-12-16 14:54:47,179 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libgdal.so.32
+2026-12-16 14:54:47,396 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libgdalalljni.so
+2026-12-16 14:54:47,401 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/proj.db
+2026-12-16 14:54:47,431 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libgdal.so.32
+2026-12-16 14:54:47,652 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3884/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libgdalalljni.so
+2026-12-16 14:54:47,665 [Driver] [com.example.app.gdal.env.GDALEnv] [INFO] - PROJ search path set to /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024/container_1777344560371_0024_01_000001/tmp/nativeutils37435298313264181
+2026-12-16 14:54:47,690 [Driver] [com.azavea.gdal.GDALWarp] [INFO] - Loaded GDALWarp Bindings from /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024/container_1777344560371_0024_01_000001/tmp/nativeutils37435298313264181/libgdalwarp_bindings-amd64.so
+2026-12-16 14:54:47,829 [Driver] [com.azavea.gdal.GDALWarp] [INFO] - com.azavea.gdal.GDALWarp: SUCCESSFUL INITIALIZATION
+2026-12-16 14:54:47,830 [Driver] [com.example.app.framework.spark.raster.init.InitRasterGDALSparkEnv$] [INFO] - Init maximum number of locked_dataset objects : 1048576
+2026-12-16 14:54:47,836 [Driver] [com.example.app.common.config.ConfigLoader$] [INFO] - Loading config: com/example/app/app-site.xml.template
+2026-12-16 14:54:47,916 [Driver] [com.example.app.common.config.ConfigLoader$] [INFO] - Loading config: ./app-gis-toolkit.xml
+2026-12-16 14:54:47,937 [Driver] [com.example.app.framework.spark.raster.init.InitRasterGDALSparkEnv$] [INFO] - Setting PROJ Search Path to /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024/container_1777344560371_0024_01_000001/tmp/nativeutils37435298313264181
+2026-12-16 14:54:47,941 [Driver] [com.example.app.framework.spark.raster.init.InitRasterGDALSparkEnv$] [INFO] - Setting GEOTIFF SRS SOURCE to EPSG
+2026-12-16 14:54:48,506 [spark-listener-group-shared] [com.example.app.framework.spark.common.listener.AppSparkListener] [INFO] - job: 0, 未找到对应的app任务id
+[IsolatedYarnTestMain] InitRasterGDALSparkEnv.init completed.
+[IsolatedYarnTestMain] Driver check: appId=application_1777344560371_0024, master=yarn, registeredContainers=3, totalSlots=4, serializer=org.apache.spark.serializer.KryoSerializer, kryoRegistrator=com.example.app.framework.spark.vector.registrator.AppSparkKryoRegistrator,com.example.app.framework.spark.raster.registrator.AppSparkKryoRasterRegistrar, uiEnabled=false, eventLogEnabled=false
+[IsolatedYarnTestMain] Driver App/GDAL check: app.framework=spark, vsiFormats=vsiwebhdfs, log4j2.configurationFile=./log4j2-test.xml, driverTmpDir=/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024/container_1777344560371_0024_01_000001/tmp, driverGdalCacheEnv=256, driverGdalCacheBytes=268435456, driverGdalVersion=3.6.4, driverNativeDir=/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024/container_1777344560371_0024_01_000001/tmp/nativeutils37435298313264181, driverProjPaths=/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024/container_1777344560371_0024_01_000001/tmp/nativeutils37435298313264181, driverProjTransform=OK:(12956617.5,4852323.3)
+2026-12-16 14:54:53,091 [spark-listener-group-shared] [com.example.app.framework.spark.common.listener.AppSparkListener] [INFO] - job: 1, 未找到对应的app任务id
+[IsolatedYarnTestMain] Executor probe: executorId=1, tasks=12, host=node-4, gdalVersion=3.6.4, projVersion=9.1.1, projTransform=OK:(12956617.5,4852323.3), projPaths=/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024/container_1777344560371_0024_01_000002/tmp/nativeutils37435288612170860, nativeDir=/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024/container_1777344560371_0024_01_000002/tmp/nativeutils37435288612170860, javaIoTmpdir=/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024/container_1777344560371_0024_01_000002/tmp, gdalCacheMax=256, gdalCacheBytes=268435456
+[IsolatedYarnTestMain] Executor probe: executorId=2, tasks=12, host=node-6, gdalVersion=3.6.4, projVersion=9.1.1, projTransform=OK:(12956617.5,4852323.3), projPaths=/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024/container_1777344560371_0024_01_000003/tmp/nativeutils20063715440336979, nativeDir=/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024/container_1777344560371_0024_01_000003/tmp/nativeutils20063715440336979, javaIoTmpdir=/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024/container_1777344560371_0024_01_000003/tmp, gdalCacheMax=256, gdalCacheBytes=268435456
+[IsolatedYarnTestMain] Executor coverage: observedNonDriver=2, registeredNonDriver=2, requested=2
+2026-12-16 14:54:54,457 [spark-listener-group-shared] [com.example.app.framework.spark.common.listener.AppSparkListener] [INFO] - job: 2, 未找到对应的app任务id
+[IsolatedYarnTestMain] Kryo shuffle check passed: keys=4, totalSum=24
+[IsolatedYarnTestMain] Stopping SparkRuntime SparkSession cleanly...
+[IsolatedYarnTestMain] SparkRuntime SparkSession stopped.
+[IsolatedYarnTestMain] === ISOLATED_YARN_TEST_RESULT: PASS ===
+
+End of LogType:stdout
+***********************************************************************
+
+Container: container_1777344560371_0024_01_000002 on node-4_38064
+LogAggregationType: AGGREGATED
+=================================================================
+LogType:directory.info
+LogLastModifiedTime:Wed Dec 16 14:54:56 +0800 2026
+LogLength:7903
+LogContents:
+ls -l:
+total 148
+lrwxrwxrwx 1 hadoop hadoop    104 Dec 16 14:54 __app__.jar -> /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3783/app-yarn-test-runner.jar
+lrwxrwxrwx 1 hadoop hadoop     99 Dec 16 14:54 app-gis-toolkit.xml -> /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/4055/app-gis-toolkit.xml
+-rw-r--r-- 1 hadoop hadoop     86 Dec 16 14:54 container_tokens
+-rwx------ 1 hadoop hadoop    734 Dec 16 14:54 default_container_executor_session.sh
+-rwx------ 1 hadoop hadoop    789 Dec 16 14:54 default_container_executor.sh
+-rwx------ 1 hadoop hadoop 120578 Dec 16 14:54 launch_container.sh
+lrwxrwxrwx 1 hadoop hadoop     93 Dec 16 14:54 log4j2-test.xml -> /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/4144/log4j2-test.xml
+lrwxrwxrwx 1 hadoop hadoop     96 Dec 16 14:54 logging.properties -> /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3984/logging.properties
+lrwxrwxrwx 1 hadoop hadoop    103 Dec 16 14:54 scala-library-2.12.15.jar -> /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/4161/scala-library-2.12.15.jar
+lrwxrwxrwx 1 hadoop hadoop     96 Dec 16 14:54 __spark_conf__ -> /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/4151/__spark_conf__.zip
+drwxrwxr-x 2 hadoop hadoop  12288 Dec 16 14:54 __spark_libs__
+drwx--x--- 2 hadoop hadoop     10 Dec 16 14:54 tmp
+find -L . -maxdepth 5 -ls:
+17418517116   28 drwx--x---   4 hadoop   hadoop      24576 Dec 16 14:54 .
+21496016955    0 drwx--x---   2 hadoop   hadoop         10 Dec 16 14:54 ./tmp
+17418517117    4 -rw-r--r--   1 hadoop   hadoop         86 Dec 16 14:54 ./container_tokens
+17418517118    4 -rw-r--r--   1 hadoop   hadoop         12 Dec 16 14:54 ./.container_tokens.crc
+17418517119  120 -rwx------   1 hadoop   hadoop     120578 Dec 16 14:54 ./launch_container.sh
+17418517280    4 -rw-r--r--   1 hadoop   hadoop        952 Dec 16 14:54 ./.launch_container.sh.crc
+17418517281    4 -rwx------   1 hadoop   hadoop        734 Dec 16 14:54 ./default_container_executor_session.sh
+17418517282    4 -rw-r--r--   1 hadoop   hadoop         16 Dec 16 14:54 ./.default_container_executor_session.sh.crc
+17418517283    4 -rwx------   1 hadoop   hadoop        789 Dec 16 14:54 ./default_container_executor.sh
+17418517284    4 -rw-r--r--   1 hadoop   hadoop         16 Dec 16 14:54 ./.default_container_executor.sh.crc
+675573437   16 drwxrwxr-x   2 hadoop   hadoop      12288 Dec 16 14:54 ./__spark_libs__
+12887609985 14348 -r-xr-xr-x   1 hadoop   hadoop   14689744 May 15  2026 ./__spark_libs__/spark-core_2.12-3.5.2.jar
+12887608707 2380 -r-xr-xr-x   1 hadoop   hadoop    2434033 May 15  2026 ./__spark_libs__/spark-network-common_2.12-3.5.2.jar
+8618500836  344 -r-xr-xr-x   1 hadoop   hadoop     351802 May 15  2026 ./__spark_libs__/spark-yarn_2.12-3.5.2.jar
+21496016859   28 -r-x------   1 hadoop   hadoop      26141 Dec 16 14:54 ./__app__.jar
+17418517093    4 -r-x------   1 hadoop   hadoop       1201 Dec 16 14:54 ./log4j2-test.xml
+10750293003    0 drwx------   3 hadoop   hadoop        154 Dec 16 14:54 ./__spark_conf__
+12902581509    4 drwx------   2 hadoop   hadoop       4096 Dec 16 14:54 ./__spark_conf__/__hadoop_conf__
+12902581510    4 -r-x------   1 hadoop   hadoop       2600 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/mapred-site.xml
+12902581511   16 -r-x------   1 hadoop   hadoop      13700 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/log4j.properties
+12902581512    4 -r-x------   1 hadoop   hadoop       2591 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/yarnservice-log4j.properties
+12902581513   20 -r-x------   1 hadoop   hadoop      16738 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/hadoop-env.sh
+12902581514    4 -r-x------   1 hadoop   hadoop       1657 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/httpfs-log4j.properties
+12902581515    4 -r-x------   1 hadoop   hadoop       3321 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/hadoop-metrics2.properties
+12902581516    4 -r-x------   1 hadoop   hadoop       2902 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/yarn-site.xml
+12902581517    4 -r-x------   1 hadoop   hadoop       3999 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/hadoop-env.cmd
+12902581518    4 -r-x------   1 hadoop   hadoop         35 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/workers
+12902581519    4 -r-x------   1 hadoop   hadoop       1201 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/core-site.xml
+12902581520    4 -r-x------   1 hadoop   hadoop       1860 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/kms-log4j.properties
+12902581521    4 -r-x------   1 hadoop   hadoop       2250 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/yarn-env.cmd
+12902581522    0 -r-x------   1 hadoop   hadoop          0 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/excludes
+12902581523   12 -r-x------   1 hadoop   hadoop       9213 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/capacity-scheduler.xml
+12902581524    4 -r-x------   1 hadoop   hadoop       3518 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/kms-acls.xml
+12902581525    4 -r-x------   1 hadoop   hadoop       1335 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/configuration.xsl
+12902581526    8 -r-x------   1 hadoop   hadoop       6383 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/yarn-env.sh
+12902581527    4 -r-x------   1 hadoop   hadoop       1688 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/hdfs-site.xml
+12902581528    4 -r-x------   1 hadoop   hadoop       2567 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/container-executor.cfg
+12902581529    4 -r-x------   1 hadoop   hadoop       1764 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/mapred-env.sh
+12902581530    4 -r-x------   1 hadoop   hadoop        683 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/hdfs-rbf-site.xml
+12902581531    4 -r-x------   1 hadoop   hadoop       2681 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/user_ec_policies.xml.template
+12902581532    4 -r-x------   1 hadoop   hadoop       3414 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/hadoop-user-functions.sh.example
+12902581533    4 -r-x------   1 hadoop   hadoop       2316 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/ssl-client.xml.example
+12902581534    4 -r-x------   1 hadoop   hadoop       1351 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/kms-env.sh
+12902581535    4 -r-x------   1 hadoop   hadoop         21 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/datas
+12902619296   12 -r-x------   1 hadoop   hadoop      11765 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/hadoop-policy.xml
+12902619297    4 -r-x------   1 hadoop   hadoop       1484 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/httpfs-env.sh
+12902619298    4 -r-x------   1 hadoop   hadoop        620 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/httpfs-site.xml
+12902619299    4 -r-x------   1 hadoop   hadoop        951 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/mapred-env.cmd
+12902619300    4 -r-x------   1 hadoop   hadoop        105 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/hdfs-env.sh
+12902619301    4 -r-x------   1 hadoop   hadoop       2697 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/ssl-server.xml.example
+12902619302    4 -r-x------   1 hadoop   hadoop        682 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/kms-site.xml
+12902619303    8 -r-x------   1 hadoop   hadoop       4113 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/mapred-queues.xml.template
+10750293004  152 -r-x------   1 hadoop   hadoop     155503 Dec 16 14:53 ./__spark_conf__/__spark_hadoop_conf__.xml
+10750293005   72 -r-x------   1 hadoop   hadoop      71853 Dec 16 14:53 ./__spark_conf__/__spark_conf__.properties
+10750293006  116 -r-x------   1 hadoop   hadoop     116388 Dec 16 14:53 ./__spark_conf__/__spark_dist_cache__.properties
+4319583669    4 -r-x------   1 hadoop   hadoop       1947 Dec 16 14:54 ./logging.properties
+15050252285   12 -r-x------   1 hadoop   hadoop       9816 Dec 16 14:54 ./app-gis-toolkit.xml
+broken symlinks(find -L . -maxdepth 5 -type l -ls):
+
+End of LogType:directory.info
+*******************************************************************************
+
+Container: container_1777344560371_0024_01_000002 on node-4_38064
+LogAggregationType: AGGREGATED
+=================================================================
+LogType:launch_container.sh
+LogLastModifiedTime:Wed Dec 16 14:54:56 +0800 2026
+LogLength:6014
+LogContents:
+#!/bin/bash
+
+set -o pipefail -e
+export PRELAUNCH_OUT="/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000002/prelaunch.out"
+exec >"${PRELAUNCH_OUT}"
+export PRELAUNCH_ERR="/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000002/prelaunch.err"
+exec 2>"${PRELAUNCH_ERR}"
+echo "Setting up env variables"
+export JAVA_HOME=${JAVA_HOME:-"/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.272.b10-1.el7_9.x86_64"}
+export HADOOP_COMMON_HOME=${HADOOP_COMMON_HOME:-"/opt/hadoop3"}
+export HADOOP_HDFS_HOME=${HADOOP_HDFS_HOME:-"/opt/hadoop3"}
+export HADOOP_CONF_DIR=${HADOOP_CONF_DIR:-"/opt/hadoop3/etc/hadoop"}
+export HADOOP_YARN_HOME=${HADOOP_YARN_HOME:-"/opt/hadoop3"}
+export HADOOP_HOME=${HADOOP_HOME:-"/opt/hadoop3"}
+export PATH=${PATH:-"/opt/hadoop3/bin:/opt/spark3/bin:/opt/scala-2.12/bin:/opt/hbase2/bin:/usr/local/bin:/usr/bin"}
+export LANG=${LANG:-"en_US.UTF-8"}
+export HADOOP_TOKEN_FILE_LOCATION="/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024/container_1777344560371_0024_01_000002/container_tokens"
+export CONTAINER_ID="container_1777344560371_0024_01_000002"
+export NM_PORT="38064"
+export NM_HOST="node-4"
+export NM_HTTP_PORT="8042"
+export LOCAL_DIRS="/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024"
+export LOCAL_USER_DIRS="/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/"
+export LOG_DIRS="/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000002"
+export USER="hadoop"
+export LOGNAME="hadoop"
+export HOME="/home/"
+export PWD="/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024/container_1777344560371_0024_01_000002"
+export LOCALIZATION_COUNTERS="331989758,337433503,464,251,10528"
+export JVM_PID="$$"
+export NM_AUX_SERVICE_mapreduce_shuffle="AAA0+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+export SPARK_YARN_STAGING_DIR="hdfs://node-1:9000/user/hadoop/.sparkStaging/application_1777344560371_0024"
+export GDAL_CACHEMAX="256"
+export SPARK_PREFER_IPV6="false"
+export CLASSPATH="$PWD/*:$PWD:$PWD/__spark_conf__:$PWD/__spark_libs__/*:$PWD/__spark_conf__/__hadoop_conf__"
+export SPARK_USER="hadoop"
+export MALLOC_ARENA_MAX="4"
+echo "Setting up job resources"
+mkdir -p __spark_libs__
+ln -sf -- "/data/hadoop3/tmp/nm-local-dir/filecache/231/spark-core_2.12-3.5.2.jar" "__spark_libs__/spark-core_2.12-3.5.2.jar"
+ln -sf -- "/data/hadoop3/tmp/nm-local-dir/filecache/162/spark-network-common_2.12-3.5.2.jar" "__spark_libs__/spark-network-common_2.12-3.5.2.jar"
+ln -sf -- "/data/hadoop3/tmp/nm-local-dir/filecache/236/spark-yarn_2.12-3.5.2.jar" "__spark_libs__/spark-yarn_2.12-3.5.2.jar"
+ln -sf -- "/data/hadoop3/tmp/nm-local-dir/filecache/36/scala-library-2.12.18.jar" "__spark_libs__/scala-library-2.12.18.jar"
+echo "Copying debugging information"
+# Creating copy of launch script
+cp "launch_container.sh" "/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000002/launch_container.sh"
+chmod 640 "/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000002/launch_container.sh"
+# Determining directory contents
+echo "ls -l:" 1>"/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000002/directory.info"
+ls -l 1>>"/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000002/directory.info"
+echo "find -L . -maxdepth 5 -ls:" 1>>"/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000002/directory.info"
+find -L . -maxdepth 5 -ls 1>>"/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000002/directory.info"
+echo "broken symlinks(find -L . -maxdepth 5 -type l -ls):" 1>>"/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000002/directory.info"
+find -L . -maxdepth 5 -type l -ls 1>>"/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000002/directory.info"
+echo "Launching container"
+exec /bin/bash -c "$JAVA_HOME/bin/java -server -Xmx4096m '-Djava.net.preferIPv6Addresses=false' '-XX:+IgnoreUnrecognizedVMOptions' '--add-opens=java.base/java.lang=ALL-UNNAMED' '--add-opens=java.base/java.lang.invoke=ALL-UNNAMED' '--add-opens=java.base/java.lang.reflect=ALL-UNNAMED' '--add-opens=java.base/java.io=ALL-UNNAMED' '--add-opens=java.base/java.net=ALL-UNNAMED' '--add-opens=java.base/java.nio=ALL-UNNAMED' '--add-opens=java.base/java.util=ALL-UNNAMED' '--add-opens=java.base/java.util.concurrent=ALL-UNNAMED' '--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED' '--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED' '--add-opens=java.base/sun.nio.ch=ALL-UNNAMED' '--add-opens=java.base/sun.nio.cs=ALL-UNNAMED' '--add-opens=java.base/sun.security.action=ALL-UNNAMED' '--add-opens=java.base/sun.util.calendar=ALL-UNNAMED' '--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED' '-Djdk.reflect.useDirectMethodHandle=false' '-Djava.util.logging.config.file=./logging.properties' '-Dlog4j2.configurationFile=./log4j2-test.xml' '-Dlog4j.configurationFile=./log4j2-test.xml' '-Dapp.config.file=./app-gis-toolkit.xml' -Djava.io.tmpdir=$PWD/tmp '-Dspark.network.timeout=300s' '-Dspark.driver.port=40586' '-Dspark.blockManager.port=0' '-Dspark.port.maxRetries=1280' '-Dspark.ui.port=0' -Dspark.yarn.app.container.log.dir=/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000002 -XX:OnOutOfMemoryError='kill %p' org.apache.spark.executor.YarnCoarseGrainedExecutorBackend --driver-url spark://CoarseGrainedScheduler@node-2:40586 --executor-id 1 --hostname node-4 --cores 2 --app-id application_1777344560371_0024 --resourceProfileId 0 1>/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000002/stdout 2>/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000002/stderr"
+
+End of LogType:launch_container.sh
+************************************************************************************
+
+Container: container_1777344560371_0024_01_000002 on node-4_38064
+LogAggregationType: AGGREGATED
+=================================================================
+LogType:prelaunch.err
+LogLastModifiedTime:Wed Dec 16 14:54:56 +0800 2026
+LogLength:0
+LogContents:
+
+End of LogType:prelaunch.err
+******************************************************************************
+
+Container: container_1777344560371_0024_01_000002 on node-4_38064
+LogAggregationType: AGGREGATED
+=================================================================
+LogType:prelaunch.out
+LogLastModifiedTime:Wed Dec 16 14:54:56 +0800 2026
+LogLength:100
+LogContents:
+Setting up env variables
+Setting up job resources
+Copying debugging information
+Launching container
+
+End of LogType:prelaunch.out
+******************************************************************************
+
+Container: container_1777344560371_0024_01_000002 on node-4_38064
+LogAggregationType: AGGREGATED
+=================================================================
+LogType:stderr
+LogLastModifiedTime:Wed Dec 16 14:54:56 +0800 2026
+LogLength:95
+LogContents:
+Native library load failed.
+java.lang.UnsatisfiedLinkError: no gdalalljni in java.library.path
+
+End of LogType:stderr
+***********************************************************************
+
+Container: container_1777344560371_0024_01_000002 on node-4_38064
+LogAggregationType: AGGREGATED
+=================================================================
+LogType:stdout
+LogLastModifiedTime:Wed Dec 16 14:54:56 +0800 2026
+LogLength:13045
+LogContents:
+2026-12-16 14:54:29,940 [main] [org.apache.hadoop.util.NativeCodeLoader] [WARN] - Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-12-16 14:54:50,885 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.azavea.gdal.GDALWarp] [INFO] - OS: linux, ARCH: amd64
+2026-12-16 14:54:50,891 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - GDAL Version:v3.6.4
+2026-12-16 14:54:50,893 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libcom_err.so.2
+2026-12-16 14:54:50,895 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libgeos.so.3.10.2
+2026-12-16 14:54:50,927 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libgeos_c.so.1
+2026-12-16 14:54:50,931 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libidn.so.11
+2026-12-16 14:54:50,932 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libjbig.so.2.0
+2026-12-16 14:54:50,934 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libjpeg.so.62
+2026-12-16 14:54:50,937 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libkeyutils.so.1
+2026-12-16 14:54:50,938 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/liblber-2.4.so.2
+2026-12-16 14:54:50,939 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libnspr4.so
+2026-12-16 14:54:50,941 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libpcre.so.1
+2026-12-16 14:54:50,945 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libplc4.so
+2026-12-16 14:54:50,946 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libplds4.so
+2026-12-16 14:54:50,946 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libnssutil3.so
+2026-12-16 14:54:50,948 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libnss3.so
+2026-12-16 14:54:50,956 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libselinux.so.1
+2026-12-16 14:54:50,958 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libkrb5support.so.0
+2026-12-16 14:54:50,959 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libk5crypto.so.3
+2026-12-16 14:54:50,962 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libkrb5.so.3
+2026-12-16 14:54:50,968 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libgssapi_krb5.so.2
+2026-12-16 14:54:50,972 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libsasl2.so.3
+2026-12-16 14:54:50,973 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libsmime3.so
+2026-12-16 14:54:50,975 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libssl3.so
+2026-12-16 14:54:50,979 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libz.so.1
+2026-12-16 14:54:50,980 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libcrypto.so.10
+2026-12-16 14:54:50,994 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libsqlite3.so.0
+2026-12-16 14:54:51,026 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libssl.so.10
+2026-12-16 14:54:51,029 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libldap-2.4.so.2
+2026-12-16 14:54:51,032 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libssh2.so.1
+2026-12-16 14:54:51,034 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libcurl.so.4
+2026-12-16 14:54:51,038 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libtiff.so.5
+2026-12-16 14:54:51,041 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libproj.so.25
+2026-12-16 14:54:51,068 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libgdal.so.32
+2026-12-16 14:54:51,285 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libgdalalljni.so
+2026-12-16 14:54:51,291 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/proj.db
+2026-12-16 14:54:51,320 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libgdal.so.32
+2026-12-16 14:54:51,510 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3885/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libgdalalljni.so
+2026-12-16 14:54:51,523 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.gdal.env.GDALEnv] [INFO] - PROJ search path set to /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024/container_1777344560371_0024_01_000002/tmp/nativeutils37435288612170860
+2026-12-16 14:54:51,542 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.azavea.gdal.GDALWarp] [INFO] - Loaded GDALWarp Bindings from /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024/container_1777344560371_0024_01_000002/tmp/nativeutils37435288612170860/libgdalwarp_bindings-amd64.so
+2026-12-16 14:54:51,655 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.azavea.gdal.GDALWarp] [INFO] - com.azavea.gdal.GDALWarp: SUCCESSFUL INITIALIZATION
+2026-12-16 14:54:51,656 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.framework.spark.raster.init.InitRasterGDALSparkEnv$] [INFO] - Init maximum number of locked_dataset objects : 1048576
+2026-12-16 14:54:51,657 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.framework.spark.raster.init.InitRasterGDALSparkEnv$] [INFO] - Setting PROJ Search Path to /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024/container_1777344560371_0024_01_000002/tmp/nativeutils37435288612170860
+2026-12-16 14:54:51,657 [Executor task launch worker for task 3.0 in stage 0.0 (TID 3)] [com.example.app.framework.spark.raster.init.InitRasterGDALSparkEnv$] [INFO] - Init maximum number of locked_dataset objects : 1048576
+2026-12-16 14:54:51,657 [Executor task launch worker for task 3.0 in stage 0.0 (TID 3)] [com.example.app.framework.spark.raster.init.InitRasterGDALSparkEnv$] [INFO] - Setting PROJ Search Path to /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024/container_1777344560371_0024_01_000002/tmp/nativeutils37435288612170860
+2026-12-16 14:54:51,660 [Executor task launch worker for task 1.0 in stage 0.0 (TID 1)] [com.example.app.framework.spark.raster.init.InitRasterGDALSparkEnv$] [INFO] - Setting GEOTIFF SRS SOURCE to EPSG
+2026-12-16 14:54:51,660 [Executor task launch worker for task 3.0 in stage 0.0 (TID 3)] [com.example.app.framework.spark.raster.init.InitRasterGDALSparkEnv$] [INFO] - Setting GEOTIFF SRS SOURCE to EPSG
+
+End of LogType:stdout
+***********************************************************************
+
+Container: container_1777344560371_0024_01_000003 on node-6_41167
+LogAggregationType: AGGREGATED
+=================================================================
+LogType:directory.info
+LogLastModifiedTime:Wed Dec 16 14:54:56 +0800 2026
+LogLength:7856
+LogContents:
+ls -l:
+total 148
+lrwxrwxrwx 1 hadoop hadoop    104 Dec 16 14:54 __app__.jar -> /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3785/app-yarn-test-runner.jar
+lrwxrwxrwx 1 hadoop hadoop     99 Dec 16 14:54 app-gis-toolkit.xml -> /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/4057/app-gis-toolkit.xml
+-rw-r--r-- 1 hadoop hadoop     86 Dec 16 14:54 container_tokens
+-rwx------ 1 hadoop hadoop    734 Dec 16 14:54 default_container_executor_session.sh
+-rwx------ 1 hadoop hadoop    789 Dec 16 14:54 default_container_executor.sh
+-rwx------ 1 hadoop hadoop 120578 Dec 16 14:54 launch_container.sh
+lrwxrwxrwx 1 hadoop hadoop     93 Dec 16 14:54 log4j2-test.xml -> /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/4146/log4j2-test.xml
+lrwxrwxrwx 1 hadoop hadoop     96 Dec 16 14:54 logging.properties -> /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3986/logging.properties
+lrwxrwxrwx 1 hadoop hadoop    103 Dec 16 14:54 scala-library-2.12.15.jar -> /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/4163/scala-library-2.12.15.jar
+lrwxrwxrwx 1 hadoop hadoop     96 Dec 16 14:54 __spark_conf__ -> /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/4153/__spark_conf__.zip
+drwxrwxr-x 2 hadoop hadoop  12288 Dec 16 14:54 __spark_libs__
+drwx--x--- 2 hadoop hadoop     10 Dec 16 14:54 tmp
+find -L . -maxdepth 5 -ls:
+8615896236   28 drwx--x---   4 hadoop   hadoop      24576 Dec 16 14:54 .
+12963763179    0 drwx--x---   2 hadoop   hadoop         10 Dec 16 14:54 ./tmp
+8615896237    4 -rw-r--r--   1 hadoop   hadoop         86 Dec 16 14:54 ./container_tokens
+8615896238    4 -rw-r--r--   1 hadoop   hadoop         12 Dec 16 14:54 ./.container_tokens.crc
+8615896239  120 -rwx------   1 hadoop   hadoop     120578 Dec 16 14:54 ./launch_container.sh
+8615896240    4 -rw-r--r--   1 hadoop   hadoop        952 Dec 16 14:54 ./.launch_container.sh.crc
+8615896241    4 -rwx------   1 hadoop   hadoop        734 Dec 16 14:54 ./default_container_executor_session.sh
+8615896242    4 -rw-r--r--   1 hadoop   hadoop         16 Dec 16 14:54 ./.default_container_executor_session.sh.crc
+8615896243    4 -rwx------   1 hadoop   hadoop        789 Dec 16 14:54 ./default_container_executor.sh
+8615896244    4 -rw-r--r--   1 hadoop   hadoop         16 Dec 16 14:54 ./.default_container_executor.sh.crc
+15037089780   16 drwxrwxr-x   2 hadoop   hadoop      12288 Dec 16 14:54 ./__spark_libs__
+12885974217 14348 -r-xr-xr-x   1 hadoop   hadoop   14689744 May 15  2026 ./__spark_libs__/spark-core_2.12-3.5.2.jar
+10742590033 2380 -r-xr-xr-x   1 hadoop   hadoop    2434033 May 15  2026 ./__spark_libs__/spark-network-common_2.12-3.5.2.jar
+6445774829 5308 -r-xr-xr-x   1 hadoop   hadoop    5433857 May 15  2026 ./__spark_libs__/scala-library-2.12.18.jar
+8615878005    4 -r-x------   1 hadoop   hadoop       1201 Dec 16 14:54 ./log4j2-test.xml
+6445973684   12 -r-x------   1 hadoop   hadoop       9816 Dec 16 14:54 ./app-gis-toolkit.xml
+2850371224    0 drwx------   3 hadoop   hadoop        154 Dec 16 14:54 ./__spark_conf__
+4322969377    4 drwx------   2 hadoop   hadoop       4096 Dec 16 14:54 ./__spark_conf__/__hadoop_conf__
+4322969378    4 -r-x------   1 hadoop   hadoop       2600 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/mapred-site.xml
+4322969379   16 -r-x------   1 hadoop   hadoop      13700 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/log4j.properties
+4322969380    4 -r-x------   1 hadoop   hadoop       2591 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/yarnservice-log4j.properties
+4322969381   20 -r-x------   1 hadoop   hadoop      16738 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/hadoop-env.sh
+4322969382    4 -r-x------   1 hadoop   hadoop       1657 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/httpfs-log4j.properties
+4322969383    4 -r-x------   1 hadoop   hadoop       3321 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/hadoop-metrics2.properties
+4322969384    4 -r-x------   1 hadoop   hadoop       2902 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/yarn-site.xml
+4322969385    4 -r-x------   1 hadoop   hadoop       3999 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/hadoop-env.cmd
+4322969386    4 -r-x------   1 hadoop   hadoop         35 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/workers
+4322969387    4 -r-x------   1 hadoop   hadoop       1201 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/core-site.xml
+4322969388    4 -r-x------   1 hadoop   hadoop       1860 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/kms-log4j.properties
+4322969389    4 -r-x------   1 hadoop   hadoop       2250 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/yarn-env.cmd
+4322969390    0 -r-x------   1 hadoop   hadoop          0 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/excludes
+4322969391   12 -r-x------   1 hadoop   hadoop       9213 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/capacity-scheduler.xml
+4322969392    4 -r-x------   1 hadoop   hadoop       3518 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/kms-acls.xml
+4322969393    4 -r-x------   1 hadoop   hadoop       1335 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/configuration.xsl
+4322969394    8 -r-x------   1 hadoop   hadoop       6383 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/yarn-env.sh
+4322969395    4 -r-x------   1 hadoop   hadoop       1688 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/hdfs-site.xml
+4322969396    4 -r-x------   1 hadoop   hadoop       2567 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/container-executor.cfg
+4322969397    4 -r-x------   1 hadoop   hadoop       1764 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/mapred-env.sh
+4322969398    4 -r-x------   1 hadoop   hadoop        683 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/hdfs-rbf-site.xml
+4322969399    4 -r-x------   1 hadoop   hadoop       2681 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/user_ec_policies.xml.template
+4322969400    4 -r-x------   1 hadoop   hadoop       3414 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/hadoop-user-functions.sh.example
+4322969401    4 -r-x------   1 hadoop   hadoop       2316 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/ssl-client.xml.example
+4322969402    4 -r-x------   1 hadoop   hadoop       1351 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/kms-env.sh
+4322969403    4 -r-x------   1 hadoop   hadoop         21 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/datas
+4322969404   12 -r-x------   1 hadoop   hadoop      11765 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/hadoop-policy.xml
+4322969405    4 -r-x------   1 hadoop   hadoop       1484 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/httpfs-env.sh
+4322969406    4 -r-x------   1 hadoop   hadoop        620 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/httpfs-site.xml
+4322969407    4 -r-x------   1 hadoop   hadoop        951 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/mapred-env.cmd
+4322969408    4 -r-x------   1 hadoop   hadoop        105 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/hdfs-env.sh
+4322969409    4 -r-x------   1 hadoop   hadoop       2697 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/ssl-server.xml.example
+4322969410    4 -r-x------   1 hadoop   hadoop        682 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/kms-site.xml
+4322969411    8 -r-x------   1 hadoop   hadoop       4113 Dec 16 14:53 ./__spark_conf__/__hadoop_conf__/mapred-queues.xml.template
+2850371225  152 -r-x------   1 hadoop   hadoop     155503 Dec 16 14:53 ./__spark_conf__/__spark_hadoop_conf__.xml
+2850371226   72 -r-x------   1 hadoop   hadoop      71853 Dec 16 14:53 ./__spark_conf__/__spark_conf__.properties
+2850371227  116 -r-x------   1 hadoop   hadoop     116388 Dec 16 14:53 ./__spark_conf__/__spark_dist_cache__.properties
+12963753266   28 -r-x------   1 hadoop   hadoop      26141 Dec 16 14:54 ./__app__.jar
+19375349883    4 -r-x------   1 hadoop   hadoop       1947 Dec 16 14:54 ./logging.properties
+broken symlinks(find -L . -maxdepth 5 -type l -ls):
+
+End of LogType:directory.info
+*******************************************************************************
+
+Container: container_1777344560371_0024_01_000003 on node-6_41167
+LogAggregationType: AGGREGATED
+=================================================================
+LogType:launch_container.sh
+LogLastModifiedTime:Wed Dec 16 14:54:56 +0800 2026
+LogLength:6018
+LogContents:
+#!/bin/bash
+
+set -o pipefail -e
+export PRELAUNCH_OUT="/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000003/prelaunch.out"
+exec >"${PRELAUNCH_OUT}"
+export PRELAUNCH_ERR="/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000003/prelaunch.err"
+exec 2>"${PRELAUNCH_ERR}"
+echo "Setting up env variables"
+export JAVA_HOME=${JAVA_HOME:-"/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.272.b10-1.el7_9.x86_64"}
+export HADOOP_COMMON_HOME=${HADOOP_COMMON_HOME:-"/opt/hadoop3"}
+export HADOOP_HDFS_HOME=${HADOOP_HDFS_HOME:-"/opt/hadoop3"}
+export HADOOP_CONF_DIR=${HADOOP_CONF_DIR:-"/opt/hadoop3/etc/hadoop"}
+export HADOOP_YARN_HOME=${HADOOP_YARN_HOME:-"/opt/hadoop3"}
+export HADOOP_HOME=${HADOOP_HOME:-"/opt/hadoop3"}
+export PATH=${PATH:-"/opt/hadoop3/bin:/opt/spark3/bin:/opt/scala-2.12/bin:/opt/hbase2/bin:/usr/local/bin:/usr/bin"}
+export LANG=${LANG:-"en_US.UTF-8"}
+export HADOOP_TOKEN_FILE_LOCATION="/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024/container_1777344560371_0024_01_000003/container_tokens"
+export CONTAINER_ID="container_1777344560371_0024_01_000003"
+export NM_PORT="41167"
+export NM_HOST="node-6"
+export NM_HTTP_PORT="8042"
+export LOCAL_DIRS="/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024"
+export LOCAL_USER_DIRS="/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/"
+export LOG_DIRS="/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000003"
+export USER="hadoop"
+export LOGNAME="hadoop"
+export HOME="/home/"
+export PWD="/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024/container_1777344560371_0024_01_000003"
+export LOCALIZATION_COUNTERS="331989758,337433503,464,251,10748"
+export JVM_PID="$$"
+export NM_AUX_SERVICE_mapreduce_shuffle="AAA0+gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+export SPARK_YARN_STAGING_DIR="hdfs://node-1:9000/user/hadoop/.sparkStaging/application_1777344560371_0024"
+export GDAL_CACHEMAX="256"
+export SPARK_PREFER_IPV6="false"
+export CLASSPATH="$PWD/*:$PWD:$PWD/__spark_conf__:$PWD/__spark_libs__/*:$PWD/__spark_conf__/__hadoop_conf__"
+export SPARK_USER="hadoop"
+export MALLOC_ARENA_MAX="4"
+echo "Setting up job resources"
+mkdir -p __spark_libs__
+ln -sf -- "/data/hadoop3/tmp/nm-local-dir/filecache/231/spark-core_2.12-3.5.2.jar" "__spark_libs__/spark-core_2.12-3.5.2.jar"
+ln -sf -- "/data/hadoop3/tmp/nm-local-dir/filecache/162/spark-network-common_2.12-3.5.2.jar" "__spark_libs__/spark-network-common_2.12-3.5.2.jar"
+ln -sf -- "/data/hadoop3/tmp/nm-local-dir/filecache/36/scala-library-2.12.18.jar" "__spark_libs__/scala-library-2.12.18.jar"
+ln -sf -- "/data/hadoop3/tmp/nm-local-dir/filecache/146/hadoop-client-api-3.3.4.jar" "__spark_libs__/hadoop-client-api-3.3.4.jar"
+echo "Copying debugging information"
+# Creating copy of launch script
+cp "launch_container.sh" "/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000003/launch_container.sh"
+chmod 640 "/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000003/launch_container.sh"
+# Determining directory contents
+echo "ls -l:" 1>"/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000003/directory.info"
+ls -l 1>>"/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000003/directory.info"
+echo "find -L . -maxdepth 5 -ls:" 1>>"/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000003/directory.info"
+find -L . -maxdepth 5 -ls 1>>"/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000003/directory.info"
+echo "broken symlinks(find -L . -maxdepth 5 -type l -ls):" 1>>"/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000003/directory.info"
+find -L . -maxdepth 5 -type l -ls 1>>"/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000003/directory.info"
+echo "Launching container"
+exec /bin/bash -c "$JAVA_HOME/bin/java -server -Xmx4096m '-Djava.net.preferIPv6Addresses=false' '-XX:+IgnoreUnrecognizedVMOptions' '--add-opens=java.base/java.lang=ALL-UNNAMED' '--add-opens=java.base/java.lang.invoke=ALL-UNNAMED' '--add-opens=java.base/java.lang.reflect=ALL-UNNAMED' '--add-opens=java.base/java.io=ALL-UNNAMED' '--add-opens=java.base/java.net=ALL-UNNAMED' '--add-opens=java.base/java.nio=ALL-UNNAMED' '--add-opens=java.base/java.util=ALL-UNNAMED' '--add-opens=java.base/java.util.concurrent=ALL-UNNAMED' '--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED' '--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED' '--add-opens=java.base/sun.nio.ch=ALL-UNNAMED' '--add-opens=java.base/sun.nio.cs=ALL-UNNAMED' '--add-opens=java.base/sun.security.action=ALL-UNNAMED' '--add-opens=java.base/sun.util.calendar=ALL-UNNAMED' '--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED' '-Djdk.reflect.useDirectMethodHandle=false' '-Djava.util.logging.config.file=./logging.properties' '-Dlog4j2.configurationFile=./log4j2-test.xml' '-Dlog4j.configurationFile=./log4j2-test.xml' '-Dapp.config.file=./app-gis-toolkit.xml' -Djava.io.tmpdir=$PWD/tmp '-Dspark.network.timeout=300s' '-Dspark.driver.port=40586' '-Dspark.blockManager.port=0' '-Dspark.port.maxRetries=1280' '-Dspark.ui.port=0' -Dspark.yarn.app.container.log.dir=/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000003 -XX:OnOutOfMemoryError='kill %p' org.apache.spark.executor.YarnCoarseGrainedExecutorBackend --driver-url spark://CoarseGrainedScheduler@node-2:40586 --executor-id 2 --hostname node-6 --cores 2 --app-id application_1777344560371_0024 --resourceProfileId 0 1>/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000003/stdout 2>/opt/hadoop3/logs/userlogs/application_1777344560371_0024/container_1777344560371_0024_01_000003/stderr"
+
+End of LogType:launch_container.sh
+************************************************************************************
+
+Container: container_1777344560371_0024_01_000003 on node-6_41167
+LogAggregationType: AGGREGATED
+=================================================================
+LogType:prelaunch.err
+LogLastModifiedTime:Wed Dec 16 14:54:56 +0800 2026
+LogLength:0
+LogContents:
+
+End of LogType:prelaunch.err
+******************************************************************************
+
+Container: container_1777344560371_0024_01_000003 on node-6_41167
+LogAggregationType: AGGREGATED
+=================================================================
+LogType:prelaunch.out
+LogLastModifiedTime:Wed Dec 16 14:54:56 +0800 2026
+LogLength:100
+LogContents:
+Setting up env variables
+Setting up job resources
+Copying debugging information
+Launching container
+
+End of LogType:prelaunch.out
+******************************************************************************
+
+Container: container_1777344560371_0024_01_000003 on node-6_41167
+LogAggregationType: AGGREGATED
+=================================================================
+LogType:stderr
+LogLastModifiedTime:Wed Dec 16 14:54:56 +0800 2026
+LogLength:95
+LogContents:
+Native library load failed.
+java.lang.UnsatisfiedLinkError: no gdalalljni in java.library.path
+
+End of LogType:stderr
+***********************************************************************
+
+Container: container_1777344560371_0024_01_000003 on node-6_41167
+LogAggregationType: AGGREGATED
+=================================================================
+LogType:stdout
+LogLastModifiedTime:Wed Dec 16 14:54:56 +0800 2026
+LogLength:13045
+LogContents:
+2026-12-16 14:54:38,830 [main] [org.apache.hadoop.util.NativeCodeLoader] [WARN] - Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-12-16 14:54:52,022 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.azavea.gdal.GDALWarp] [INFO] - OS: linux, ARCH: amd64
+2026-12-16 14:54:52,026 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - GDAL Version:v3.6.4
+2026-12-16 14:54:52,027 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libcom_err.so.2
+2026-12-16 14:54:52,030 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libgeos.so.3.10.2
+2026-12-16 14:54:52,055 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libgeos_c.so.1
+2026-12-16 14:54:52,058 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libidn.so.11
+2026-12-16 14:54:52,059 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libjbig.so.2.0
+2026-12-16 14:54:52,060 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libjpeg.so.62
+2026-12-16 14:54:52,062 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libkeyutils.so.1
+2026-12-16 14:54:52,063 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/liblber-2.4.so.2
+2026-12-16 14:54:52,064 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libnspr4.so
+2026-12-16 14:54:52,066 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libpcre.so.1
+2026-12-16 14:54:52,069 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libplc4.so
+2026-12-16 14:54:52,071 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libplds4.so
+2026-12-16 14:54:52,071 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libnssutil3.so
+2026-12-16 14:54:52,073 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libnss3.so
+2026-12-16 14:54:52,082 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libselinux.so.1
+2026-12-16 14:54:52,083 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libkrb5support.so.0
+2026-12-16 14:54:52,085 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libk5crypto.so.3
+2026-12-16 14:54:52,087 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libkrb5.so.3
+2026-12-16 14:54:52,094 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libgssapi_krb5.so.2
+2026-12-16 14:54:52,097 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libsasl2.so.3
+2026-12-16 14:54:52,099 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libsmime3.so
+2026-12-16 14:54:52,101 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libssl3.so
+2026-12-16 14:54:52,104 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libz.so.1
+2026-12-16 14:54:52,106 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libcrypto.so.10
+2026-12-16 14:54:52,120 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libsqlite3.so.0
+2026-12-16 14:54:52,154 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libssl.so.10
+2026-12-16 14:54:52,157 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libldap-2.4.so.2
+2026-12-16 14:54:52,160 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libssh2.so.1
+2026-12-16 14:54:52,162 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libcurl.so.4
+2026-12-16 14:54:52,166 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libtiff.so.5
+2026-12-16 14:54:52,170 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libproj.so.25
+2026-12-16 14:54:52,199 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libgdal.so.32
+2026-12-16 14:54:52,431 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libgdalalljni.so
+2026-12-16 14:54:52,436 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/proj.db
+2026-12-16 14:54:52,470 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libgdal.so.32
+2026-12-16 14:54:52,672 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - jar:file:/data/hadoop3/tmp/nm-local-dir/usercache/hadoop/filecache/3887/gdal-warp-bindings-3.6.4.jar!/resources/gdal/v3.6.4/linux/amd64/libgdalalljni.so
+2026-12-16 14:54:52,684 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.gdal.env.GDALEnv] [INFO] - PROJ search path set to /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024/container_1777344560371_0024_01_000003/tmp/nativeutils20063715440336979
+2026-12-16 14:54:52,704 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.azavea.gdal.GDALWarp] [INFO] - Loaded GDALWarp Bindings from /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024/container_1777344560371_0024_01_000003/tmp/nativeutils20063715440336979/libgdalwarp_bindings-amd64.so
+2026-12-16 14:54:52,828 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.azavea.gdal.GDALWarp] [INFO] - com.azavea.gdal.GDALWarp: SUCCESSFUL INITIALIZATION
+2026-12-16 14:54:52,829 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.framework.spark.raster.init.InitRasterGDALSparkEnv$] [INFO] - Init maximum number of locked_dataset objects : 1048576
+2026-12-16 14:54:52,829 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.framework.spark.raster.init.InitRasterGDALSparkEnv$] [INFO] - Setting PROJ Search Path to /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024/container_1777344560371_0024_01_000003/tmp/nativeutils20063715440336979
+2026-12-16 14:54:52,829 [Executor task launch worker for task 2.0 in stage 0.0 (TID 2)] [com.example.app.framework.spark.raster.init.InitRasterGDALSparkEnv$] [INFO] - Init maximum number of locked_dataset objects : 1048576
+2026-12-16 14:54:52,829 [Executor task launch worker for task 2.0 in stage 0.0 (TID 2)] [com.example.app.framework.spark.raster.init.InitRasterGDALSparkEnv$] [INFO] - Setting PROJ Search Path to /data/hadoop3/tmp/nm-local-dir/usercache/hadoop/appcache/application_1777344560371_0024/container_1777344560371_0024_01_000003/tmp/nativeutils20063715440336979
+2026-12-16 14:54:52,836 [Executor task launch worker for task 0.0 in stage 0.0 (TID 0)] [com.example.app.framework.spark.raster.init.InitRasterGDALSparkEnv$] [INFO] - Setting GEOTIFF SRS SOURCE to EPSG
+2026-12-16 14:54:52,836 [Executor task launch worker for task 2.0 in stage 0.0 (TID 2)] [com.example.app.framework.spark.raster.init.InitRasterGDALSparkEnv$] [INFO] - Setting GEOTIFF SRS SOURCE to EPSG
+
+End of LogType:stdout
+***********************************************************************
+

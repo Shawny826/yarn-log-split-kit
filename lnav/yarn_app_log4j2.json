@@ -1,0 +1,23 @@
+{
+  "$schema": "https://lnav.org/schemas/format-v1.schema.json",
+  "yarn_app_log4j2": {
+    "title": "YARN app log4j2 (bracketed level)",
+    "description": "%d{yyyy-MM-dd HH:mm:ss,SSS} [%t] [%c] [%p] - %m%n",
+    "regex": {
+      "std": {
+        "pattern": "^(?<timestamp>\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2},\\d{3}) \\[(?<thread>[^\\]]*)\\] \\[(?<logger>[^\\]]*)\\] \\[(?<level>[A-Z]+)\\s*\\] - (?<body>.*)$"
+      }
+    },
+    "level-field": "level",
+    "body-field": "body",
+    "value": {
+      "thread": { "kind": "string", "identifier": true },
+      "logger": { "kind": "string", "identifier": true },
+      "level": { "kind": "string" }
+    },
+    "sample": [
+      { "line": "2026-12-16 14:54:47,016 [Driver] [com.example.SomeClass] [INFO] - message text" },
+      { "line": "2026-12-16 14:54:10,001 [main] [org.apache.hadoop.util.NativeCodeLoader] [WARN] - Unable to load native-hadoop library" }
+    ]
+  }
+}
