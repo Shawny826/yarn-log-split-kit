@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "tiny-trellis",
+    "description": "按工作区动态注入 tiny-trellis 会话状态（含压缩后恢复），并在每轮结束前运行项目检查脚本。"
+  }
+}

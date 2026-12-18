@@ -1,0 +1,31 @@
+{
+  "name": "@tiny-trellis/dsh-plugin",
+  "version": "0.1.0",
+  "description": "tiny-trellis workflow lifecycle hooks for DeepSeek Harness (SessionStart status injection with compaction recovery and Stop project checks).",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "engines": {
+    "dsh": ">=0.2.2-rc.5"
+  },
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "overlay.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

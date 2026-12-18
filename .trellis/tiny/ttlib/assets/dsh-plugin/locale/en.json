@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "tiny-trellis",
+    "description": "Injects tiny-trellis session status (including after compaction) and runs project checks before a turn stops."
+  }
+}

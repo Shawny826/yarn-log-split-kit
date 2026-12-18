@@ -1,0 +1,3 @@
+- insert:
+    - id: tiny-trellis
+      name: '@tiny-trellis/dsh-plugin'

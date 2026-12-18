@@ -48,13 +48,16 @@ def parse_segments(data: bytes):
 
 
 def detect_role(container: str, launch_sh: bytes | None) -> str:
-    if launch_sh:
+    if launch_sh is not None:
         if b"org.apache.spark.deploy.yarn.ApplicationMaster" in launch_sh:
             return "driver"
         em = re.search(rb"--executor-id (\d+)", launch_sh)
         if em:
             return f"executor-{em.group(1).decode()}"
-    return "am" if container.endswith("_000001") else container.rsplit("_", 1)[-1]
+        return f"container-{container.rsplit('_', 1)[-1][-6:]}"
+    if container.endswith("_000001"):
+        return "driver"
+    return f"container-{container.rsplit('_', 1)[-1][-6:]}"
 
 
 def timeline_records(role: str, logtype: str, text: str):
