@@ -27,7 +27,7 @@ jobs:
         run: |
           mkdir -p site
           cp web/index.html site/index.html
-          python3 -I proto/yarnlog_split_proto.py samples/run-20261216-145322-6345c0/yarn.log site/demo
+          pwsh -NoLogo -NoProfile -Command "Set-StrictMode -Version Latest; . './src/Split-YarnLog.ps1'; Split-YarnLog -LiteralPath './samples/run-20261216-145322-6345c0/yarn.log' -OutDir './site/demo' | Out-Null"
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:

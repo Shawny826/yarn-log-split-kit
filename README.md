@@ -11,10 +11,13 @@
 
 | 路径 | 内容 |
 |---|---|
+| `src/Split-YarnLog.ps1` | PowerShell 5.1 兼容的正式字节级拆分器和高亮流式读取函数 |
+| `tests/Split-YarnLog.Tests.ps1` | Pester 测试，涵盖样本、格式异常、路径安全、字节保留、索引和高亮 |
+| `INTEGRATION.md` | 回流到 Windows 提交脚本第 7 步的接入片段、失败策略和未验证边界 |
 | `docs/2026-12-16-yarn-aggregated-log-viewer-research.md` | 调研报告：开源方案盘点、横向对比、实测记录、落地建议（已脱敏的副本） |
 | `samples/run-20261216-145322-6345c0/yarn.log` | **脱敏样本**。3 个容器，每个容器 6 个 LogType，共 18 段、89,575 字节，纯 LF。**只读测试夹具** |
 | `proto/yarnlog_split_proto.py` | 87 行 Python 拆分原型，用法：`python -I proto/yarnlog_split_proto.py <yarn.log> <out>` |
-| `lnav/yarn_app_log4j2.json` | lnav 自定义格式，匹配业务日志格式 `%d{yyyy-MM-dd HH:mm:ss,SSS} [%t] [%c] [%p] - %m%n`，安装命令：`lnav -i` |
+| `lnav/yarn_app_log4j2.json` | lnav 自定义格式，匹配业务日志格式 `%d{yyyy-MM-dd HH:mm:ss,SSS} [%t] [%c] [%p] - %m%n` |
 | `web/index.html` | 浏览器端日志查看器。选择拆分器输出目录后，可按角色、LogType、级别和关键词查看日志 |
 | `ref/`（**不在 git 中**） | 源项目的提交脚本和测试主类，只留在本地作参考，已被 `.gitignore` 排除。原因是其中含内网地址和路径 |
 
@@ -54,8 +57,8 @@
 ## 回流到源项目
 
 1. 在本仓库完成 BRIEF 中的交付物，所有测试通过。
-2. 把拆分脚本复制到源项目的 `.docs/testing/yarn-spark-runner/`。
-3. 在 Windows 上按 `INTEGRATION.md`（交付物之一）修改提交脚本的第 7 步。
+2. 把 `src/Split-YarnLog.ps1` 复制到源项目的 `.docs/testing/yarn-spark-runner/`。
+3. 在 Windows 上按 `INTEGRATION.md` 修改提交脚本的第 7 步。Linux PowerShell 7 测试和静态 5.1 语法检查通过，但 Windows PowerShell 5.1 与源项目 SSH 字节边界仍待复验。
 4. 对测试集群实际提交一次，验证端到端。
 
 源项目里的提交脚本如果有改动，需要重新复制到本地 `ref/`，以源项目为准。
@@ -65,8 +68,40 @@
 仓库的 GitHub Pages 会自动部署 `web/index.html`。打开页面后可以先点击“加载内置脱敏样例”，也可以选择 `Split-YarnLog` 生成的输出目录。选择的文件只在浏览器本地读取，不会上传。查看本地输出时可以运行：
 
 ```bash
-python3 proto/yarnlog_split_proto.py samples/run-20261216-145322-6345c0/yarn.log out/sample-view
+pwsh -NoProfile -Command "Set-StrictMode -Version Latest; . ./src/Split-YarnLog.ps1; Split-YarnLog -LiteralPath ./samples/run-20261216-145322-6345c0/yarn.log -OutDir ./out/sample-view"
 python3 -m http.server 8000 --directory .
 ```
 
-然后访问 `http://localhost:8000/web/`，选择 `out/sample-view`。查看器兼容当前 Python 原型的角色索引对象，也兼容正式拆分器约定的 `containers` 数组索引。
+然后访问 `http://localhost:8000/web/`，选择 `out/sample-view`。查看器加载正式拆分器约定的 `containers` 数组索引。
+
+## PowerShell 测试
+
+在仓库根目录运行非性能测试。性能夹具默认跳过。
+
+```powershell
+Invoke-Pester -Path ./tests -Output Detailed
+```
+
+需要单独采集性能基线时显式设置环境变量，再选择 `Perf` 标签。
+
+```powershell
+$env:YARN_LOG_SPLIT_RUN_PERF = '1'
+try {
+    Invoke-Pester -Path ./tests -Output Detailed -Tag Perf
+}
+finally {
+    Remove-Item Env:YARN_LOG_SPLIT_RUN_PERF -ErrorAction SilentlyContinue
+}
+```
+
+## lnav 合并查看
+
+下面把格式放在 `out/` 下的独立配置目录，不安装到用户配置。先按前面的命令生成 `out/sample-view`，再从三个容器打开 stdout。lnav 会按日志时间合并显示。
+
+```powershell
+New-Item -ItemType Directory -Force -Path out/lnav-config/formats/installed | Out-Null
+Copy-Item -LiteralPath lnav/yarn_app_log4j2.json -Destination out/lnav-config/formats/installed/
+lnav -I out/lnav-config out/sample-view/driver/stdout out/sample-view/executor-1/stdout out/sample-view/executor-2/stdout
+```
+
+查看其他日志类型时，把相同的 LogType 文件路径替换到命令中。
