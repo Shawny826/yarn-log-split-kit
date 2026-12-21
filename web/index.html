@@ -108,6 +108,7 @@
         <strong>加载拆分输出目录</strong>
         <small>选择包含 <code>index.json</code>、<code>timeline.log</code> 和角色目录的文件夹。文件只在浏览器本地读取，不会上传。</small>
         <label class="file-button">选择目录<input id="folderInput" type="file" webkitdirectory multiple></label>
+        <button id="demoButton" class="primary" type="button" style="margin-left: 8px">加载内置脱敏样例</button>
       </div>
     </section>
 
@@ -146,6 +147,7 @@
       var $ = function (id) { return document.getElementById(id); };
       var folderInput = $("folderInput");
       var dropZone = $("dropZone");
+      var demoButton = $("demoButton");
 
       function setNotice(message, kind) {
         var notice = $("notice");
@@ -395,7 +397,40 @@
         }).catch(function (error) { setNotice("加载失败：" + error.message, "error"); });
       }
 
+      function loadRemoteDemo() {
+        var base = "demo/";
+        setNotice("正在加载内置脱敏样例…");
+        fetch(base + "index.json", { cache: "no-store" }).then(function (response) {
+          if (!response.ok) throw new Error("内置样例不可用（HTTP " + response.status + "）");
+          return response.json();
+        }).then(function (raw) {
+          state.containers = normalizeContainers(raw);
+          if (!state.containers.length) throw new Error("内置样例索引为空");
+          var paths = ["timeline.log"];
+          state.containers.forEach(function (item) {
+            Object.keys(item.logTypes || {}).forEach(function (logtype) {
+              paths.push(item.role + "/" + (logtype === "directory.info" || logtype === "launch_container.sh" ? "_meta/" : "") + logtype);
+            });
+          });
+          return Promise.all(paths.map(function (path) {
+            return fetch(base + path, { cache: "no-store" }).then(function (response) {
+              if (!response.ok) throw new Error("无法读取内置样例文件 " + path);
+              return response.blob();
+            }).then(function (blob) { state.files.set(path, blob); });
+          }));
+        }).then(function () {
+          state.activeRole = state.containers[0].role;
+          state.activeView = "timeline"; state.search = ""; state.level = "ALL"; state.timelineLimit = 3000;
+          return state.files.get("timeline.log").text();
+        }).then(function (timelineText) {
+          state.timeline = parseTimeline(timelineText);
+          setNotice("已加载内置脱敏样例。你也可以选择自己的拆分输出目录。", "success");
+          render();
+        }).catch(function (error) { setNotice("加载内置样例失败：" + error.message, "error"); });
+      }
+
       folderInput.addEventListener("change", function () { loadFiles(folderInput.files); });
+      demoButton.addEventListener("click", loadRemoteDemo);
       ["dragenter", "dragover"].forEach(function (name) { dropZone.addEventListener(name, function (event) { event.preventDefault(); dropZone.classList.add("dragging"); }); });
       ["dragleave", "drop"].forEach(function (name) { dropZone.addEventListener(name, function (event) { event.preventDefault(); dropZone.classList.remove("dragging"); }); });
       dropZone.addEventListener("drop", function (event) { loadFiles(event.dataTransfer.files); });

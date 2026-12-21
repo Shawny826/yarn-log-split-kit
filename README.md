@@ -62,7 +62,7 @@
 
 ## Web 预览
 
-仓库的 GitHub Pages 会自动部署 `web/index.html`。打开页面后选择 `Split-YarnLog` 生成的输出目录，文件只在浏览器本地读取，不会上传。查看本地输出时可以运行：
+仓库的 GitHub Pages 会自动部署 `web/index.html`。打开页面后可以先点击“加载内置脱敏样例”，也可以选择 `Split-YarnLog` 生成的输出目录。选择的文件只在浏览器本地读取，不会上传。查看本地输出时可以运行：
 
 ```bash
 python3 proto/yarnlog_split_proto.py samples/run-20261216-145322-6345c0/yarn.log out/sample-view
