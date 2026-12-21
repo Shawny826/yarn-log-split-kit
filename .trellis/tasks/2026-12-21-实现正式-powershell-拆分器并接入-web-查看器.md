@@ -24,9 +24,9 @@
 - Added `INTEGRATION.md` with integration guidance and explicit Windows/SSH byte-boundary follow-up checks. Updated README and the Pages workflow.
 
 ## Next
-1. Re-run the Pages build and UI interaction smoke test on the final source, then check `git diff` and `samples/`.
-2. Close and record this task with the independent review findings addressed.
-3. Commit and push only the approved source changes, then verify the Pages workflow deployment.
+1. Re-run the Pages build and UI interaction smoke test on the final source, then check `git diff` and `samples/`. (Done.)
+2. Close and record this task with the independent review findings addressed. (Done.)
+3. Commit and push only the approved source changes, then verify the Pages workflow deployment. (Done: commit `8e3263a`, Pages run `50778510831` succeeded.)
 
 ## Decisions
 - Preserve raw LogType file bodies byte-for-byte and derive timeline/highlight text from UTF-8 decoding.
