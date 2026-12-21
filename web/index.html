@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YARN Log Split Viewer</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1020;
+      --panel: #131a2b;
+      --panel-2: #19233a;
+      --line: #2a3857;
+      --text: #e7edf8;
+      --muted: #91a0bb;
+      --accent: #72a7ff;
+      --accent-2: #8ef0c7;
+      --warn: #ffd479;
+      --error: #ff8e9e;
+      --raw: #c7b6ff;
+      --mono: "Cascadia Code", "SFMono-Regular", Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-width: 1080px;
+      background: radial-gradient(circle at 10% 0%, #18264a 0, var(--bg) 42rem);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    button, input, select { font: inherit; }
+    button { cursor: pointer; }
+    .shell { max-width: 1600px; margin: 0 auto; padding: 28px; }
+    .hero { display: flex; justify-content: space-between; gap: 28px; align-items: flex-start; }
+    h1 { margin: 0; font-size: 30px; letter-spacing: -.02em; }
+    h2 { margin: 0; font-size: 18px; }
+    h3 { margin: 0; font-size: 15px; }
+    .subtitle { margin: 8px 0 0; color: var(--muted); }
+    .picker {
+      min-width: 360px;
+      padding: 18px;
+      border: 1px dashed #5677ae;
+      border-radius: 14px;
+      background: rgba(23, 38, 70, .72);
+    }
+    .picker.dragging { border-color: var(--accent-2); background: rgba(33, 75, 78, .72); }
+    .picker strong { display: block; margin-bottom: 5px; }
+    .picker small { color: var(--muted); display: block; margin-bottom: 12px; line-height: 1.5; }
+    .file-button, .primary {
+      display: inline-flex; align-items: center; justify-content: center;
+      border: 0; border-radius: 8px; padding: 9px 14px;
+      background: var(--accent); color: #091120; font-weight: 700;
+    }
+    .file-button input { display: none; }
+    .notice { margin: 22px 0; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; color: var(--muted); background: rgba(19,26,43,.78); }
+    .notice.error { border-color: #8d4454; color: #ffc4cc; }
+    .notice.success { border-color: #397e69; color: #b8f8df; }
+    .stats { display: grid; grid-template-columns: repeat(4, minmax(130px, 1fr)); gap: 12px; margin: 20px 0; }
+    .stat { padding: 15px 17px; border: 1px solid var(--line); border-radius: 12px; background: rgba(19,26,43,.86); }
+    .stat b { display: block; font-size: 23px; color: var(--accent-2); }
+    .stat span { color: var(--muted); font-size: 12px; }
+    .workspace { display: grid; grid-template-columns: 285px minmax(0, 1fr); gap: 16px; align-items: start; }
+    .side, .content-panel { border: 1px solid var(--line); border-radius: 14px; background: rgba(19,26,43,.9); overflow: hidden; }
+    .side-title, .panel-head { padding: 16px 18px; border-bottom: 1px solid var(--line); }
+    .side-title { display: flex; justify-content: space-between; align-items: center; }
+    .role-list { padding: 8px; }
+    .role-item { width: 100%; text-align: left; border: 1px solid transparent; border-radius: 9px; padding: 12px; color: var(--text); background: transparent; }
+    .role-item:hover, .role-item.active { border-color: #47679d; background: var(--panel-2); }
+    .role-item b { display: block; }
+    .role-item small { display: block; margin-top: 4px; color: var(--muted); font-family: var(--mono); font-size: 11px; overflow-wrap: anywhere; }
+    .panel-head { display: flex; justify-content: space-between; gap: 14px; align-items: flex-start; }
+    .panel-head p { margin: 5px 0 0; color: var(--muted); font-size: 12px; }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 8px; padding: 12px 18px; border-bottom: 1px solid var(--line); background: rgba(25,35,58,.62); }
+    .toolbar input, .toolbar select { min-width: 150px; border: 1px solid #3b4d72; border-radius: 7px; padding: 8px 10px; color: var(--text); background: #0d1426; }
+    .toolbar input.search { min-width: 260px; flex: 1; }
+    .tabs { display: flex; gap: 5px; padding: 12px 18px 0; border-bottom: 1px solid var(--line); }
+    .tab { border: 1px solid transparent; border-bottom: 0; border-radius: 7px 7px 0 0; padding: 8px 12px; color: var(--muted); background: transparent; }
+    .tab.active { border-color: var(--line); color: var(--text); background: var(--bg); }
+    .log-view { min-height: 500px; max-height: calc(100vh - 310px); overflow: auto; margin: 0; padding: 16px 18px; color: #dbe6fa; background: #080d19; font-family: var(--mono); font-size: 12px; line-height: 1.55; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .timeline-wrap { max-height: calc(100vh - 310px); overflow: auto; background: #080d19; }
+    table { width: 100%; border-collapse: collapse; font-family: var(--mono); font-size: 12px; }
+    th { position: sticky; top: 0; z-index: 1; padding: 10px 12px; text-align: left; color: var(--muted); background: #111a2c; border-bottom: 1px solid var(--line); }
+    td { padding: 8px 12px; vertical-align: top; border-bottom: 1px solid rgba(42,56,87,.55); }
+    td.ts { white-space: nowrap; color: var(--accent-2); }
+    td.role, td.logtype { white-space: nowrap; color: #b6c9ee; }
+    td.level { white-space: nowrap; font-weight: 700; }
+    tr.level-WARN td.level { color: var(--warn); }
+    tr.level-ERROR td.level { color: var(--error); }
+    tr.level-RAW td.level { color: var(--raw); }
+    td.message { white-space: pre-wrap; overflow-wrap: anywhere; }
+    .empty { padding: 42px; text-align: center; color: var(--muted); }
+    .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 14px 18px 0; }
+    .meta { padding: 10px 12px; border-radius: 8px; background: #10192b; }
+    .meta b { display: block; margin-bottom: 4px; font-family: var(--mono); font-size: 12px; }
+    .meta span { color: var(--muted); font-size: 12px; }
+    .footer { padding: 22px 0 6px; color: var(--muted); font-size: 12px; }
+    @media (max-width: 1120px) { body { min-width: 0; } .shell { padding: 18px; } .hero { display: block; } .picker { margin-top: 18px; } .workspace { grid-template-columns: 1fr; } .side { position: static; } }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <div>
+        <h1>YARN Log Split Viewer</h1>
+        <p class="subtitle">按角色查看拆分后的容器日志，或按时间线跨 Driver / Executor 排查问题。</p>
+      </div>
+      <div id="dropZone" class="picker">
+        <strong>加载拆分输出目录</strong>
+        <small>选择包含 <code>index.json</code>、<code>timeline.log</code> 和角色目录的文件夹。文件只在浏览器本地读取，不会上传。</small>
+        <label class="file-button">选择目录<input id="folderInput" type="file" webkitdirectory multiple></label>
+      </div>
+    </section>
+
+    <div id="notice" class="notice">尚未加载日志。请先选择拆分器输出目录。</div>
+    <section id="stats" class="stats" hidden></section>
+    <section id="workspace" class="workspace" hidden>
+      <aside class="side">
+        <div class="side-title"><h2>容器角色</h2><span id="roleCount"></span></div>
+        <div id="roleList" class="role-list"></div>
+      </aside>
+      <section class="content-panel">
+        <div id="panelHead" class="panel-head"></div>
+        <div id="toolbar" class="toolbar"></div>
+        <div id="panelBody"></div>
+      </section>
+    </section>
+    <p class="footer">提示：拆分后的原始内容按 UTF-8 读取用于展示，非法字节会显示为替换字符。原始拆分文件不会被修改。</p>
+  </main>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var state = {
+        files: new Map(),
+        containers: [],
+        timeline: [],
+        activeRole: "",
+        activeView: "timeline",
+        search: "",
+        level: "ALL",
+        timelineLimit: 3000,
+        roleFiles: []
+      };
+
+      var $ = function (id) { return document.getElementById(id); };
+      var folderInput = $("folderInput");
+      var dropZone = $("dropZone");
+
+      function setNotice(message, kind) {
+        var notice = $("notice");
+        notice.textContent = message;
+        notice.className = "notice" + (kind ? " " + kind : "");
+      }
+
+      function makeElement(tag, className, text) {
+        var element = document.createElement(tag);
+        if (className) element.className = className;
+        if (text !== undefined) element.textContent = text;
+        return element;
+      }
+
+      function clear(element) {
+        while (element.firstChild) element.removeChild(element.firstChild);
+      }
+
+      function relativeFilePath(file, rootPrefix) {
+        var path = file.webkitRelativePath || file.name;
+        path = path.replace(/\\/g, "/").replace(/^\/+/, "");
+        if (rootPrefix && path.indexOf(rootPrefix + "/") === 0) path = path.slice(rootPrefix.length + 1);
+        return path;
+      }
+
+      function locateFile(path) {
+        if (state.files.has(path)) return state.files.get(path);
+        var suffix = "/" + path;
+        var found = null;
+        state.files.forEach(function (file, key) {
+          if (!found && key.slice(-suffix.length) === suffix) found = file;
+        });
+        return found;
+      }
+
+      function normalizeContainers(raw) {
+        var source = Array.isArray(raw && raw.containers) ? raw.containers : [];
+        if (!source.length && raw && !Array.isArray(raw)) {
+          Object.keys(raw).forEach(function (role) {
+            var item = raw[role] || {};
+            source.push({
+              role: role,
+              roleSource: item.roleSource || "prototype",
+              containerId: item.containerId || item.container || "",
+              node: item.node || "",
+              logTypes: item.logTypes || item.logtypes || {},
+              levelCounts: item.levelCounts || {}
+            });
+          });
+        }
+        return source.filter(function (item) {
+          return item && typeof item.role === "string" && item.role.length > 0;
+        }).map(function (item) {
+          return {
+            role: item.role,
+            roleSource: item.roleSource || "unknown",
+            containerId: item.containerId || item.container || "",
+            node: item.node || "",
+            logTypes: item.logTypes || item.logtypes || {},
+            levelCounts: item.levelCounts || {}
+          };
+        });
+      }
+
+      function parseTimeline(text) {
+        return text.split(/\r\n|\n|\r/).filter(function (line) { return line.length > 0; }).map(function (line) {
+          var timestamp = line.slice(0, 23).trim();
+          var rest = line.length > 24 ? line.slice(24) : "";
+          var match = rest.match(/^(\S+)\s+(\S+)\s+(\S+)(?:\s+(.*))?$/);
+          if (!match) return { ts: timestamp, role: "", logtype: "", level: "RAW", message: rest, raw: line };
+          return { ts: timestamp, role: match[1], logtype: match[2], level: match[3], message: match[4] || "", raw: line };
+        });
+      }
+
+      function textMatches(record) {
+        var query = state.search.trim().toLocaleLowerCase();
+        if (state.level !== "ALL" && record.level !== state.level) return false;
+        if (!query) return true;
+        return (record.raw || "").toLocaleLowerCase().indexOf(query) >= 0;
+      }
+
+      function renderStats() {
+        var stats = $("stats");
+        clear(stats);
+        var logFileCount = state.containers.reduce(function (total, item) { return total + Object.keys(item.logTypes).length; }, 0);
+        var records = state.timeline.length;
+        [[state.containers.length, "角色"], [logFileCount, "日志文件"], [records, "时间线记录"], [state.containers.reduce(function (n, item) { return n + Number(item.levelCounts && item.levelCounts.ERROR || 0); }, 0), "ERROR 计数"]].forEach(function (pair) {
+          var card = makeElement("div", "stat");
+          card.appendChild(makeElement("b", "", String(pair[0])));
+          card.appendChild(makeElement("span", "", pair[1]));
+          stats.appendChild(card);
+        });
+        stats.hidden = false;
+      }
+
+      function renderRoleList() {
+        var list = $("roleList");
+        clear(list);
+        $("roleCount").textContent = String(state.containers.length);
+        state.containers.forEach(function (item) {
+          var button = makeElement("button", "role-item" + (item.role === state.activeRole ? " active" : ""));
+          button.type = "button";
+          button.appendChild(makeElement("b", "", item.role));
+          button.appendChild(makeElement("small", "", item.containerId || "未提供容器 ID"));
+          button.appendChild(makeElement("small", "", (item.node || "未提供节点") + " · " + (item.roleSource || "unknown")));
+          button.addEventListener("click", function () { state.activeRole = item.role; state.activeView = "timeline"; render(); });
+          list.appendChild(button);
+        });
+      }
+
+      function renderPanelHead() {
+        var head = $("panelHead");
+        clear(head);
+        if (state.activeView === "timeline") {
+          var title = makeElement("div");
+          title.appendChild(makeElement("h2", "", "跨容器时间线"));
+          title.appendChild(makeElement("p", "", "按时间戳排序，记录来自各角色的 stdout 和 stderr。"));
+          head.appendChild(title);
+          head.appendChild(makeElement("span", "", state.timeline.length + " 条"));
+          return;
+        }
+        var item = state.containers.find(function (entry) { return entry.role === state.activeRole; });
+        var title = makeElement("div");
+        title.appendChild(makeElement("h2", "", state.activeRole));
+        title.appendChild(makeElement("p", "", (item && item.containerId || "") + " · " + (item && item.node || "")));
+        head.appendChild(title);
+        head.appendChild(makeElement("span", "", (item && item.roleSource) || "unknown"));
+      }
+
+      function makeToolbarButton(label, value, active) {
+        var button = makeElement("button", "tab" + (active ? " active" : ""), label);
+        button.type = "button";
+        button.addEventListener("click", function () { state.activeView = value; render(); });
+        return button;
+      }
+
+      function renderToolbar() {
+        var toolbar = $("toolbar");
+        clear(toolbar);
+        toolbar.appendChild(makeToolbarButton("时间线", "timeline", state.activeView === "timeline"));
+        if (state.activeView === "timeline") {
+          var search = makeElement("input", "search");
+          search.type = "search"; search.placeholder = "搜索角色、LogType、级别或消息"; search.value = state.search;
+          search.addEventListener("input", function (event) { state.search = event.target.value; renderBody(); });
+          toolbar.appendChild(search);
+          var level = makeElement("select");
+          ["ALL", "WARN", "ERROR", "INFO", "DEBUG", "RAW"].forEach(function (value) {
+            var option = makeElement("option", "", value === "ALL" ? "全部级别" : value);
+            option.value = value; option.selected = state.level === value; level.appendChild(option);
+          });
+          level.addEventListener("change", function (event) { state.level = event.target.value; renderBody(); });
+          toolbar.appendChild(level);
+        } else {
+          var search = makeElement("input", "search");
+          search.type = "search"; search.placeholder = "过滤当前文件行"; search.value = state.search;
+          search.addEventListener("input", function (event) { state.search = event.target.value; renderBody(); });
+          toolbar.appendChild(search);
+        }
+        (state.roleFiles || []).forEach(function (file) {
+          toolbar.appendChild(makeToolbarButton(file.label, file.path, state.activeView === file.path));
+        });
+      }
+
+      function renderTimeline() {
+        var body = $("panelBody");
+        clear(body);
+        var records = state.timeline.filter(function (record) { return textMatches(record); });
+        if (!records.length) { body.appendChild(makeElement("div", "empty", "没有符合条件的时间线记录。")); return; }
+        var wrap = makeElement("div", "timeline-wrap");
+        var table = makeElement("table");
+        var thead = makeElement("thead");
+        var row = makeElement("tr");
+        ["时间戳", "角色", "LogType", "级别", "消息"].forEach(function (label) { row.appendChild(makeElement("th", "", label)); });
+        thead.appendChild(row); table.appendChild(thead);
+        var tbody = makeElement("tbody");
+        records.slice(0, state.timelineLimit).forEach(function (record) {
+          var tr = makeElement("tr", "level-" + record.level);
+          [record.ts || "-", record.role, record.logtype, record.level, record.message].forEach(function (value, index) {
+            tr.appendChild(makeElement("td", ["ts", "role", "logtype", "level", "message"][index], value));
+          });
+          tbody.appendChild(tr);
+        });
+        table.appendChild(tbody); wrap.appendChild(table); body.appendChild(wrap);
+        if (records.length > state.timelineLimit) {
+          var more = makeElement("button", "primary", "继续显示后续记录（剩余 " + (records.length - state.timelineLimit) + " 条）");
+          more.style.margin = "12px 18px";
+          more.addEventListener("click", function () { state.timelineLimit += 3000; renderBody(); });
+          body.appendChild(more);
+        }
+      }
+
+      function renderRoleFile() {
+        var body = $("panelBody");
+        clear(body);
+        var file = locateFile(state.activeView);
+        if (!file) { body.appendChild(makeElement("div", "empty", "该 LogType 文件不存在，已跳过。")); return; }
+        file.text().then(function (text) {
+          var lines = text.split(/\r\n|\n|\r/);
+          var query = state.search.trim().toLocaleLowerCase();
+          if (query) lines = lines.filter(function (line) { return line.toLocaleLowerCase().indexOf(query) >= 0; });
+          var view = makeElement("pre", "log-view", lines.join("\n"));
+          body.appendChild(view);
+          if (query && !lines.length) body.appendChild(makeElement("div", "empty", "当前文件没有匹配行。"));
+        }).catch(function (error) { body.appendChild(makeElement("div", "empty", "读取文件失败：" + error.message)); });
+      }
+
+      function renderBody() { if (state.activeView === "timeline") renderTimeline(); else renderRoleFile(); }
+
+      function render() {
+        renderStats(); renderRoleList();
+        var item = state.containers.find(function (entry) { return entry.role === state.activeRole; });
+        if (item) {
+          state.roleFiles = Object.keys(item.logTypes || {}).map(function (logtype) {
+            var path = item.role + "/" + (logtype === "directory.info" || logtype === "launch_container.sh" ? "_meta/" : "") + logtype;
+            return { label: logtype, path: path };
+          });
+        } else state.roleFiles = [];
+        renderPanelHead(); renderToolbar(); renderBody();
+        $("workspace").hidden = false;
+      }
+
+      function loadFiles(fileList) {
+        var files = Array.from(fileList || []);
+        if (!files.length) return;
+        var rawPaths = files.map(function (file) { return (file.webkitRelativePath || file.name).replace(/\\/g, "/"); });
+        var indexPath = rawPaths.find(function (path) { return path.split("/").pop().toLocaleLowerCase() === "index.json"; });
+        if (!indexPath) { setNotice("未找到 index.json，请选择拆分器输出目录。", "error"); return; }
+        var rootPrefix = indexPath.split("/").slice(0, -1).join("/");
+        state.files = new Map();
+        files.forEach(function (file) { state.files.set(relativeFilePath(file, rootPrefix), file); });
+        var indexFile = state.files.get("index.json") || locateFile("index.json");
+        if (!indexFile) { setNotice("无法读取 index.json。", "error"); return; }
+        indexFile.text().then(function (jsonText) {
+          var raw;
+          try { raw = JSON.parse(jsonText); } catch (error) { throw new Error("index.json 不是有效 JSON"); }
+          state.containers = normalizeContainers(raw);
+          if (!state.containers.length) throw new Error("index.json 没有有效的 containers 数组");
+          var timelineFile = locateFile("timeline.log");
+          return (timelineFile ? timelineFile.text() : Promise.resolve(""));
+        }).then(function (timelineText) {
+          state.timeline = parseTimeline(timelineText);
+          state.activeRole = state.containers[0].role;
+          state.activeView = "timeline";
+          state.search = ""; state.level = "ALL"; state.timelineLimit = 3000;
+          setNotice("已加载 " + state.containers.length + " 个角色，可以从左侧切换查看。", "success");
+          render();
+        }).catch(function (error) { setNotice("加载失败：" + error.message, "error"); });
+      }
+
+      folderInput.addEventListener("change", function () { loadFiles(folderInput.files); });
+      ["dragenter", "dragover"].forEach(function (name) { dropZone.addEventListener(name, function (event) { event.preventDefault(); dropZone.classList.add("dragging"); }); });
+      ["dragleave", "drop"].forEach(function (name) { dropZone.addEventListener(name, function (event) { event.preventDefault(); dropZone.classList.remove("dragging"); }); });
+      dropZone.addEventListener("drop", function (event) { loadFiles(event.dataTransfer.files); });
+    }());
+  </script>
+</body>
+</html>
