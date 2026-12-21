@@ -39,3 +39,12 @@
 - Checks: no project checks registered
 - Review: independent
 - Commit: c5222e9 (with uncommitted changes)
+
+## 2026-12-21 18:18
+- Reason: 完成严格字节级 PowerShell 拆分器、Pages 查看器接入、测试和线上部署验证
+- Changed: .github/workflows/pages.yml, .trellis/tasks/2026-12-21-实现正式-powershell-拆分器并接入-web-查看器.md, INTEGRATION.md, README.md, configs/default/de-keymap.json.sample, configs/default/default-keymap.json.sample, configs/default/default-theme.json.sample, configs/default/dracula.json.sample, configs/default/eldar.json.sample, configs/default/fr-keymap.json.sample, configs/default/grayscale.json.sample, configs/default/modus-operandi.json.sample, configs/default/monocai.json.sample, configs/default/night-owl.json.sample, configs/default/root-config.json.sample, configs/default/solarized-dark.json.sample, configs/default/solarized-light.json.sample, configs/default/sv-keymap.json.sample, configs/default/uk-keymap.json.sample, configs/default/us-keymap.json.sample, src/Split-YarnLog.ps1, tests/Split-YarnLog.Tests.ps1, web/index.html
+- Verify: `out/pwsh-7.7.1/pwsh -NoLogo -NoProfile -Command 'Import-Module Pester -RequiredVersion 5.7.1; Invoke-Pester -Path ./tests -Output Detailed'` — exit 0 — Tests Passed: 18, Failed: 0, Skipped: 1, Inconclusive: 0, NotRun: 0
+- Checks: no project checks registered
+- Review: independent
+- Task: .trellis/tasks/2026-12-21-实现正式-powershell-拆分器并接入-web-查看器.md
+- Commit: 591a282 (with uncommitted changes)

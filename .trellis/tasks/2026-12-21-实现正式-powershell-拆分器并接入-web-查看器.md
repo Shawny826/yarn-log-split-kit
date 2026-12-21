@@ -1,5 +1,5 @@
 # 实现正式 PowerShell 拆分器并接入 Web 查看器
-- Status: active
+- Status: closed
 - Goal: 实现符合 BRIEF 严格字节解析、角色识别、索引和时间线要求的 PowerShell 拆分器，并让 Web 查看器可以加载正式拆分器输出和内置脱敏样例。
 - Acceptance criteria:
   - `src/Split-YarnLog.ps1` 提供 `Split-YarnLog` 和 `Get-YarnLogHighlight`，在 PowerShell StrictMode 下可加载。
